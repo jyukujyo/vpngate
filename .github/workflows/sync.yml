@@ -32,6 +32,8 @@ name: 更新并检测 VPNGate 节点
 # 不在 runner 上对外提供任何代理服务, 不挖矿、不发垃圾流量, 符合 GitHub 使用政策。
 on:
   workflow_dispatch:  # 由服务器定时器 / Actions 页面手动触发
+  schedule:
+    - cron: '0 */3 * * *'
 
 permissions:
   contents: write
@@ -167,7 +169,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${TELEGRAM_BOT_TOKEN:-}" ]; then
-            echo "::error::未配置 secret TELEGRAM_BOT_TOKEN"; exit 1
+            echo "::notice::未配置 secret TELEGRAM_BOT_TOKEN, skipping Telegram push"; exit 0
           fi
           if [ -z "${TELEGRAM_CHAT_ID:-}" ]; then
             echo "::error::未配置 secret TELEGRAM_CHAT_ID"; exit 1
