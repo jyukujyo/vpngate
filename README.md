@@ -13,17 +13,17 @@
 
 | 客户端 / 协议 | 订阅链接 |
 |---|---|
-| **v2rayN / Shadowrocket / Streisand 等**（VLESS + WebSocket，每行一条） | `https://raw.githubusercontent.com/sdise/vpngate/main/vpngate-v2ray.txt` |
-| **Clash / Clash Verge / Mihomo 等**（YAML 配置） | `https://raw.githubusercontent.com/sdise/vpngate/main/vpngate-clash.yaml` |
-| **VLESS + WebSocket**（与 v2rayN 订阅同内容，沿用旧文件名） | `https://raw.githubusercontent.com/sdise/vpngate/main/vpngate-xhttp.txt` |
+| **v2rayN / Shadowrocket / Streisand 等**（VLESS + WebSocket，每行一条） | `https://raw.githubusercontent.com/jyukujyo/vpngate/main/vpngate-v2ray.txt` |
+| **Clash / Clash Verge / Mihomo 等**（YAML 配置） | `https://raw.githubusercontent.com/jyukujyo/vpngate/main/vpngate-clash.yaml` |
+| **VLESS + WebSocket**（与 v2rayN 订阅同内容，沿用旧文件名） | `https://raw.githubusercontent.com/jyukujyo/vpngate/main/vpngate-xhttp.txt` |
 
 国内访问 GitHub raw 较慢时，可换 jsdelivr 加速镜像（内容相同）：
 
 | 客户端 / 协议 | jsdelivr 镜像 |
 |---|---|
-| v2rayN 系（VLESS ws） | `https://cdn.jsdelivr.net/gh/sdise/vpngate@main/vpngate-v2ray.txt` |
-| Clash 系 | `https://cdn.jsdelivr.net/gh/sdise/vpngate@main/vpngate-clash.yaml` |
-| VLESS ws（xhttp 文件名） | `https://cdn.jsdelivr.net/gh/sdise/vpngate@main/vpngate-xhttp.txt` |
+| v2rayN 系（VLESS ws） | `https://cdn.jsdelivr.net/gh/jyukujyo/vpngate@main/vpngate-v2ray.txt` |
+| Clash 系 | `https://cdn.jsdelivr.net/gh/jyukujyo/vpngate@main/vpngate-clash.yaml` |
+| VLESS ws（xhttp 文件名） | `https://cdn.jsdelivr.net/gh/jyukujyo/vpngate@main/vpngate-xhttp.txt` |
 
 ---
 
@@ -331,7 +331,7 @@
 | 有效库 | `vpngate_tested.csv` —— xray 实测有效的节点 |
 | 订阅文件 | `vpngate-v2ray.txt`（VLESS ws）/ `vpngate-clash.yaml`（Clash）/ `vpngate-xhttp.txt`（VLESS ws，沿用旧文件名），均由有效库生成 |
 | 入口地址 | `singgcdn.singgnetworkcdn.com:443`（VLESS 链接中的 `@` 后地址） |
-| 更新频率 | **每 3 小时**：抓取增量 + 检测有效性 + 重建订阅（外部定时器触发 `sync.yml`） |
+| 更新频率 | **每 3 小时**：抓取增量 + 检测有效性 + 重建订阅（由 GitHub Actions 定时触发 `sync.yml`） |
 | 每周清理 | **每 7 天**用有效库覆盖原始库，防止无效节点越积越多 |
 | 转换原理 | 见 [`vpngate.md`](vpngate.md)（模板拆解、fdip 路径方案详解） |
 
@@ -353,7 +353,7 @@
 | `scripts/build_xhttp.py` | 由有效库生成 `vpngate-xhttp.txt`（VLESS + ws，复用统一链接模板） |
 | `scripts/sstp_check.py` | 轻量节点探测：直接对节点做 SSTP 握手（纯标准库，无需 xray），用于体检/排查 |
 | `scripts/gen_readme.py` | 统计脚本：把总节点、有效节点与各国最快链接写回本文件的自动区块 |
-| `.github/workflows/sync.yml` | 主工作流：每 3 小时「抓取 + 检测 + 重建订阅 + 提交」（外部定时器触发） |
+| `.github/workflows/sync.yml` | 主工作流：每 3 小时「抓取 + 检测 + 重建订阅 + 提交」（由 GitHub Actions 定时触发） |
 | `.github/workflows/prune.yml` | 每周用有效库覆盖清理原始库工作流 |
 | `vpngate-fetch.log` | 抓取运行日志 |
 
@@ -404,9 +404,9 @@ vless://<UUID>@singgcdn.singgnetworkcdn.com:443?encryption=none&security=tls
 
 数据分三层流转：**原始库 → 有效库 → 订阅文件**。
 
-**主流水线 `.github/workflows/sync.yml`（每 3 小时）** —— 由**外部定时器**触发
-（服务器 crontab 调用 GitHub API 的 `workflow_dispatch`），不使用 GitHub 原生 `schedule`
-（后者是 best-effort，高负载时会延迟数十分钟甚至丢点）。单次运行依次执行：
+**主流水线 `.github/workflows/sync.yml`** —— 由 **GitHub Actions** 每 3 小时定时自动运行
+（GitHub 原生 `schedule` 定时触发，也可在 Actions 页面手动触发 `workflow_dispatch`；
+`schedule` 为 best-effort，高负载时可能延迟）。单次运行依次执行：
 
 1. **抓取更新**：拉取官方 API，只追加新出现的 Hostname 到 `vpngate.csv`（原始库），
    并重建 `vpngate.txt`（全量 VLESS 链接列表）；
