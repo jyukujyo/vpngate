@@ -4753,3 +4753,20 @@
 [2026-12-18 21:26:38]   ... 另有 47 个未列出
 [2026-12-18 21:26:38] vpngate.txt 已重建: 1114 条
 [2026-12-18 21:26:38] 完成
+[2026-12-19 03:09:04] 开始抓取 VPNGate 数据
+[2026-12-19 03:09:06] API 返回 90 个 TCP 中继
+[2026-12-19 03:09:06] vpngate.csv 现有 1114 个 Hostname
+[2026-12-19 03:09:06] 新增 59 个节点,忽略已存在 31 个
+[2026-12-19 03:09:06]   + vpn399630262.opengw.net (Brazil, 140.41 Mbps, TCP:995)
+[2026-12-19 03:09:06]   + vpn731000406.opengw.net (Brazil, 87.25 Mbps, TCP:1311)
+[2026-12-19 03:09:06]   + vpn962496160.opengw.net (Croatia (LOCAL Name: Hrvatska), 213.83 Mbps, TCP:443)
+[2026-12-19 03:09:06]   + vpn118469396.opengw.net (Croatia (LOCAL Name: Hrvatska), 211.54 Mbps, TCP:443)
+[2026-12-19 03:09:06]   + vpn193250002.opengw.net (Croatia (LOCAL Name: Hrvatska), 109.87 Mbps, TCP:443)
+[2026-12-19 03:09:06]   + vpn106604129.opengw.net (Indonesia, 37.23 Mbps, TCP:1608)
+[2026-12-19 03:09:06]   + public-vpn-142.opengw.net (Japan, 1152.92 Mbps, TCP:443)
+[2026-12-19 03:09:06]   + vpn450574567.opengw.net (Japan, 930.45 Mbps, TCP:995)
+[2026-12-19 03:09:06]   + vpn993894201.opengw.net (Japan, 918.14 Mbps, TCP:1651)
+[2026-12-19 03:09:06]   + vpn184169581.opengw.net (Japan, 672.92 Mbps, TCP:1713)
+[2026-12-19 03:09:06]   ... 另有 49 个未列出
+[2026-12-19 03:09:06] vpngate.txt 已重建: 1173 条
+[2026-12-19 03:09:06] 完成
