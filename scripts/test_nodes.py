@@ -43,6 +43,7 @@
 仅使用 Python 标准库; xray 与 curl 由运行环境提供。
 """
 
+import base64
 import csv
 import importlib.util
 import json
@@ -100,8 +101,21 @@ def parse_link(link):
 
     path = one("path")
     m = re.search(r"sstp://[^@\s]+@([^:/?#\s]+):(\d+)", path)
-    if not m:
-        return None
+    if m:
+        node_host, node_port = m.group(1), int(m.group(2))
+    else:
+        # edgetunnel 链式代理路径 /video/<base64SecretEncode(JSON)>?ed=2560
+        vm = re.match(r"/video/([^?]+)", path)
+        if not vm or not u.username:
+            return None
+        try:
+            mixed = base64.b64decode(vm.group(1))
+            key = u.username.encode()
+            payload = bytes(b ^ key[i % len(key)] for i, b in enumerate(mixed))
+            data = json.loads(payload)
+            node_host, node_port = data["hostname"], int(data["port"])
+        except Exception:
+            return None
     alpn_raw = one("alpn", "h2,http/1.1")
     return {
         "uuid": u.username,
@@ -114,8 +128,8 @@ def parse_link(link):
         "net": one("type", "ws"),
         "host": one("host") or one("sni") or u.hostname,
         "path": path,
-        "node_host": m.group(1),
-        "node_port": int(m.group(2)),
+        "node_host": node_host,
+        "node_port": node_port,
     }
 
 
@@ -125,7 +139,7 @@ def build_xray_config(info, socks_port):
     # 节点, 会出现"100% 有效"的假象。在 path 后追加 global=1 强制入口走落地,
     # 才能真正检验节点本身。
     path = info["path"]
-    if FORCE_GLOBAL:
+    if FORCE_GLOBAL and not path.startswith("/video/"):
         path += ("&" if "?" in path else "?") + "global=1"
     stream = {"network": info["net"]}
     if info["security"] == "tls":
