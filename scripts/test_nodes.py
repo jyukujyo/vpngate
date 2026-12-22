@@ -164,14 +164,12 @@ def build_xray_config(info, socks_port):
         "outbounds": [
             {
                 "protocol": "vless",
+                # Xray 新版移除了 settings.vnext, 改为扁平 settings
                 "settings": {
-                    "vnext": [
-                        {
-                            "address": info["address"],
-                            "port": info["port"],
-                            "users": [{"id": info["uuid"], "encryption": "none"}],
-                        }
-                    ]
+                    "address": info["address"],
+                    "port": info["port"],
+                    "id": info["uuid"],
+                    "encryption": "none",
                 },
                 "streamSettings": stream,
             }
