@@ -1,0 +1,38 @@
+name: debug-entry
+on: workflow_dispatch
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: install xray
+        run: |
+          curl -fsSL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip || curl -fsSL -o /tmp/xray.zip $(curl -fsSL -o /dev/null -w '%{url_effective}' https://github.com/XTLS/Xray-core/releases/latest | sed 's/tag/download/')/Xray-linux-64.zip
+          mkdir -p /tmp/xray-bin && unzip -o /tmp/xray.zip xray -d /tmp/xray-bin && chmod +x /tmp/xray-bin/xray && /tmp/xray-bin/xray version
+      - name: test variants
+        env: {XRAY_BIN: /tmp/xray-bin/xray}
+        run: |
+          python3 - << 'PY'
+          import importlib.util, json, subprocess, time, os
+          spec=importlib.util.spec_from_file_location('d','vpngate-daily.py'); d=importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
+          spec2=importlib.util.spec_from_file_location('t','scripts/test_nodes.py'); t=importlib.util.module_from_spec(spec2); spec2.loader.exec_module(t)
+          rows=d.read_rows('vpngate.csv')[:5]
+          for row in rows:
+              link=d.build_vless_link(row); info=t.parse_link(link)
+              print('NODE',row['Hostname'],row['TCP_Port'],'path',info['path'][:50])
+              for label,alpn in [('orig',info['alpn']),('http11',['http/1.1']),('h2',['h2'])]:
+                  info2=dict(info); info2['alpn']=alpn
+                  cfg=t.build_xray_config(info2,18080); cfg['log']={'loglevel':'debug'}
+                  open('/tmp/cfg.json','w').write(json.dumps(cfg))
+                  p=subprocess.Popen([os.environ['XRAY_BIN'],'-c','/tmp/cfg.json'],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+                  time.sleep(1.5)
+                  r=subprocess.run(['curl','-s','-o','/dev/null','-w','%{http_code}','--socks5-hostname','127.0.0.1:18080','--max-time','12','https://www.google.com/generate_204'],capture_output=True,text=True)
+                  print(label,'curl',r.stdout,'rc',r.returncode)
+                  p.terminate()
+                  try: out,_=p.communicate(timeout=5)
+                  except Exception: p.kill(); out,_=p.communicate()
+                  print('\n'.join(out.splitlines()[-8:]))
+          PY
