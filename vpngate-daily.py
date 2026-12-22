@@ -33,6 +33,7 @@ VPNGate 增量抓取脚本(每 3 小时运行一次)
 import base64
 import csv
 import datetime
+import json
 import os
 import re
 import sys
@@ -58,17 +59,18 @@ TXT_PATH = os.environ.get("VPNGATE_TXT", _default_in_csv_dir("vpngate.txt"))
 
 # v2rayN 分享链接模板(见用户 2026-09-26 提供的模板链接;
 # 2026-09-27 入口地址由 61.172.182.19 改为 saas.sin.fan;
-# 2026-10-27 入口改为 singgcdn.singgnetworkcdn.com, Host/SNI 改为 snippet.edgeoneai.cc.cd)
+# 2026-10-27 入口改为 singgcdn.singgnetworkcdn.com, Host/SNI 改为 snippet.edgeoneai.cc.cd;
+# 2026-12-23 该入口已失效 (525/1034, 实测 0 有效), 改为自有 Pages 入口 vpngate-entry.pages.dev)
 VLESS_UUID = "495c7195-85b8-498a-bf20-2ea9ce9175b5"
-VLESS_SERVER = "singgcdn.singgnetworkcdn.com:443"
+VLESS_SERVER = "vpngate-entry.pages.dev:443"
 VLESS_BASE = (
     f"vless://{VLESS_UUID}@{VLESS_SERVER}"
-    "?encryption=none&security=tls&sni=snippet.edgeoneai.cc.cd"
-    "&fp=chrome&alpn=h3%2Ch2&type=ws&host=snippet.edgeoneai.cc.cd&path="
+    "?encryption=none&security=tls&sni=vpngate-entry.pages.dev"
+    "&fp=chrome&alpn=h3%2Ch2&type=ws&host=vpngate-entry.pages.dev&path="
 )
 
 # Clash 订阅固定参数(与 VLESS 模板同源)
-CLASH_SNI = "snippet.edgeoneai.cc.cd"
+CLASH_SNI = "vpngate-entry.pages.dev"
 
 # ---------------------------------------------------------------------------
 # Clash 国内外分流
@@ -228,8 +230,22 @@ def short_hostname(hostname):
 
 
 def fdip_path(hostname, tcp_port):
-    """/fdip=sstp://vpn:vpn@{hostname}:{tcp_port}?ed=2560 (URL 编码前原文)."""
-    return f"/fdip=sstp://vpn:vpn@{hostname}:{tcp_port}?ed=2560"
+    """edgetunnel 链式代理路径: /video/<base64SecretEncode(JSON)>?ed=2560。
+
+    入口为自有 Pages 项目 vpngate-entry.pages.dev (edgetunnel _worker.js),
+    JSON 为 {"type":"sstp","username":"vpn","password":"vpn",
+    "hostname":..., "port":...}, 以 VLESS_UUID 为密钥逐字节 XOR 后 base64,
+    与 _worker.js 的 base64SecretEncode/Decode 对应; 该路径强制全局走
+    SSTP 落地, 不会直连目标。
+    """
+    payload = json.dumps(
+        {"type": "sstp", "username": "vpn", "password": "vpn",
+         "hostname": hostname, "port": int(tcp_port)},
+        separators=(",", ":"),
+    ).encode()
+    key = VLESS_UUID.encode()
+    mixed = bytes(b ^ key[i % len(key)] for i, b in enumerate(payload))
+    return f"/video/{base64.b64encode(mixed).decode()}?ed=2560"
 
 
 # ---------------------------------------------------------------------------
