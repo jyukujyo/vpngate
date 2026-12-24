@@ -144,7 +144,7 @@ vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@vpngate-entry.pages.dev:443
 
 数据分两条线生成：
 
-1. **`vpngate.txt`（全量列表）**：每天 17:37（北京时间）任务调用
+1. **`vpngate.txt`（全量列表）**：每 3 小时任务调用
    `rebuild_v2ray_links(vpngate.csv, vpngate.txt)`，由原始库全量重建，
    未经有效性检测；同时作为检测任务的输入。
 2. **订阅文件（有效节点）**：`scripts/test_nodes.py` 每次检测后调用
@@ -327,8 +327,8 @@ rules:
 
 | 层 | 文件 | 更新方式 |
 |---|---|---|
-| 原始库 | `vpngate.csv` | 每天抓取增量追加；每周被有效库覆盖清理一次 |
-| 全量列表 | `vpngate.txt` | 每天由原始库重建；检测的输入 |
+| 原始库 | `vpngate.csv` | 每 3 小时抓取增量追加；每周被有效库覆盖清理一次 |
+| 全量列表 | `vpngate.txt` | 每 3 小时由原始库重建；检测的输入 |
 | 有效库 | `vpngate_tested.csv` | 每次 xray 实测后全量重写 |
 | 订阅 | `vpngate-v2ray.txt`（v2rayN） | 由有效库生成 |
 | 订阅 | `vpngate-clash.yaml`（Clash YAML） | 由有效库生成 |
@@ -342,5 +342,5 @@ rules:
 | `vpngate-v2ray.txt` | v2rayN 分享链接（每行一条） |
 | `vpngate-clash.yaml` | Clash 订阅（YAML） |
 | `scripts/test_nodes.py` | 有效性检测：读取 vpngate.txt 实测 → 写有效库 → 重建订阅（不碰原始库） |
-| `.github/workflows/vpngate-daily.yml` | 主流水线：抓取 + 检测 + 重建订阅 + 提交（每天 17:37 北京时间，GitHub Actions 定时触发） |
+| `.github/workflows/sync.yml` | 主流水线：抓取 + 检测 + 重建订阅 + 提交（每 3 小时，外部定时器触发） |
 | `.github/workflows/prune.yml` | 每周用有效库覆盖清理原始库 |
