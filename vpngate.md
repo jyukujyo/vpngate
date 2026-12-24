@@ -1,7 +1,7 @@
 # vpngate.md — VPNGate 数据获取与 VLESS 链接转换详解
 
 > 本文档详细说明 `vpngate.csv` 的数据来源、过滤规则，以及如何将其转换为
-> `vpngate-v2ray.txt` 中的 v2rayN 分享链接（含 `singgcdn.singgnetworkcdn.com` 入口替换与
+> `vpngate-v2ray.txt` 中的 v2rayN 分享链接（含 `vpngate-entry.pages.dev` 入口替换与
 > `fdip` 路径方案的完整拆解）。
 
 ---
@@ -58,7 +58,7 @@ vless://<UUID>@<SERVER>?encryption=none&security=tls&sni=snippet.edgeoneai.cc.cd
 | 参数 | 值 | 说明 |
 |---|---|---|
 | UUID | `495c7195-85b8-498a-bf20-2ea9ce9175b5` | 用户自有 VLESS 账号的 UUID |
-| SERVER | `singgcdn.singgnetworkcdn.com:443` | **入口地址（2026-09-27 起由 `61.172.182.19:443` 替换）** |
+| SERVER | `vpngate-entry.pages.dev:443` | **现入口地址** |
 | encryption | `none` | VLESS 无内层加密（外层靠 TLS） |
 | security | `tls` | 传输层 TLS |
 | sni | `snippet.edgeoneai.cc.cd` | TLS SNI |
@@ -81,11 +81,11 @@ vless://<UUID>@<SERVER>?encryption=none&security=tls&sni=snippet.edgeoneai.cc.cd
 /fdip=sstp://vpn:vpn@vpn228702251.opengw.net:1587?ed=2560
 ```
 
-含义：入口 Worker（`singgcdn.singgnetworkcdn.com:443`）收到 WebSocket 连接后，读取 `fdip`
+含义：入口 Worker（`vpngate-entry.pages.dev:443`）收到 WebSocket 连接后，读取 `fdip`
 参数，使用 **SSTP 协议**、以用户名/密码 `vpn`/`vpn` 拨号到对应的 VPNGate
 志愿者节点（`ed=2560` 为 SSTP 加密参数），再把流量桥接回去。也就是说：
 
-- **入口**（固定）：`singgcdn.singgnetworkcdn.com:443` —— 用户自己的 Cloudflare Workers
+- **入口**（固定）：`vpngate-entry.pages.dev:443` —— 用户自己的 Cloudflare Workers
 - **出口**（每行不同）：`{hostname}:{tcp_port}` —— VPNGate 志愿者 SSTP 节点
 
 ## 6. 备注（`#` 后面的名字）构成
@@ -125,7 +125,7 @@ vless://<UUID>@<SERVER>?encryption=none&security=tls&sni=snippet.edgeoneai.cc.cd
 ## 7. 完整链接示例（拆解）
 
 ```text
-vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@singgcdn.singgnetworkcdn.com:443
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@vpngate-entry.pages.dev:443
   ?encryption=none
   &security=tls
   &sni=snippet.edgeoneai.cc.cd
@@ -191,7 +191,7 @@ GET https://my.ippure.com/v1/info
 ```yaml
 - name: "家宽|纯净度:7|Japan|241.51|落地:219.100.37.15"  # 与 VLESS 备注同格式
   type: vless
-  server: singgcdn.singgnetworkcdn.com
+  server: vpngate-entry.pages.dev
   port: 443
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
   network: ws
