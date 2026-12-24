@@ -1,6 +1,6 @@
 # vpngate — VPNGate 节点自动采集与 VLESS 订阅
 
-本仓库每 3 小时自动从 **VPNGate 官方 API** 采集全球志愿者 VPN 中继节点，
+本仓库每天 17:37（北京时间）自动从 **VPNGate 官方 API** 采集全球志愿者 VPN 中继节点，
 并用 **xray 内核逐个实测**连通性，只把有效节点做成订阅，
 保证订阅里都是可用节点。
 
@@ -8,7 +8,7 @@
 
 ## 📡 订阅链接（重点）
 
-> 每 3 小时自动采集 + 检测更新，直接填入客户端的"订阅"即可。
+> 每天 17:37（北京时间）自动采集 + 检测更新，直接填入客户端的"订阅"即可。
 > 以下三个订阅均由**同一批有效节点**生成，按客户端/协议三选一：
 
 | 客户端 / 协议 | 订阅链接 |
@@ -32,13 +32,13 @@
 下面两组数据由 GitHub Actions 自动写入（脚本 `scripts/gen_readme.py`），
 **标记行之间请勿手工编辑**。
 
-### 原始库（每 3 小时抓取后更新）
+### 原始库（每天抓取后更新）
 
 <!-- BEGIN:TOTAL -->
 > 更新时间：2026-12-24 09:52 UTC ｜ 原始库累计 **1234** 个节点，覆盖 **37** 个国家/地区
 <!-- END:TOTAL -->
 
-### 有效节点（每 3 小时检测后更新）
+### 有效节点（每天检测后更新）
 
 <!-- BEGIN:TESTED -->
 > 检测时间：2026-12-24 09:52 UTC ｜ 实测有效 **587** 个节点，覆盖 **22** 个国家/地区，平均速度 **268 Mbps**
@@ -307,8 +307,8 @@
 | 全量列表 | `vpngate.txt` —— 原始库全部节点的 VLESS 链接（未经检测），检测的输入 |
 | 有效库 | `vpngate_tested.csv` —— xray 实测有效的节点 |
 | 订阅文件 | `vpngate-v2ray.txt`（VLESS ws）/ `vpngate-clash.yaml`（Clash）/ `vpngate-xhttp.txt`（VLESS ws，沿用旧文件名），均由有效库生成 |
-| 入口地址 | `singgcdn.singgnetworkcdn.com:443`（VLESS 链接中的 `@` 后地址） |
-| 更新频率 | **每 3 小时**：抓取增量 + 检测有效性 + 重建订阅（由 GitHub Actions 定时触发 `sync.yml`） |
+| 入口地址 | `vpngate-entry.pages.dev:443`（VLESS 链接中的 `@` 后地址） |
+| 更新频率 | **每天 17:37（北京时间，cron 37 9 * * * UTC）**：抓取增量 + 检测有效性 + 重建订阅（由 GitHub Actions 定时触发 `vpngate-daily.yml`） |
 | 每周清理 | **每 7 天**用有效库覆盖原始库，防止无效节点越积越多 |
 | 转换原理 | 见 [`vpngate.md`](vpngate.md)（模板拆解、fdip 路径方案详解） |
 
@@ -330,7 +330,7 @@
 | `scripts/build_xhttp.py` | 由有效库生成 `vpngate-xhttp.txt`（VLESS + ws，复用统一链接模板） |
 | `scripts/sstp_check.py` | 轻量节点探测：直接对节点做 SSTP 握手（纯标准库，无需 xray），用于体检/排查 |
 | `scripts/gen_readme.py` | 统计脚本：把总节点、有效节点与各国最快链接写回本文件的自动区块 |
-| `.github/workflows/sync.yml` | 主工作流：每 3 小时「抓取 + 检测 + 重建订阅 + 提交」（由 GitHub Actions 定时触发） |
+| `.github/workflows/vpngate-daily.yml` | 主工作流：每天 17:37（北京时间）「抓取 + 检测 + 重建订阅 + 提交」（由 GitHub Actions 定时触发） |
 | `.github/workflows/prune.yml` | 每周用有效库覆盖清理原始库工作流 |
 | `vpngate-fetch.log` | 抓取运行日志 |
 
@@ -341,7 +341,7 @@
 每条链接形如（已解码示意）：
 
 ```text
-vless://<UUID>@singgcdn.singgnetworkcdn.com:443?encryption=none&security=tls
+vless://<UUID>@vpngate-entry.pages.dev:443?encryption=none&security=tls
   &sni=snippet.edgeoneai.cc.cd&fp=chrome&alpn=h3,h2&type=ws
   &host=snippet.edgeoneai.cc.cd
   &path=/fdip=sstp://vpn:vpn@vpn228702251.opengw.net:1587?ed=2560
@@ -350,7 +350,7 @@ vless://<UUID>@singgcdn.singgnetworkcdn.com:443?encryption=none&security=tls
 
 **两段式设计**，重点理解：
 
-1. **入口（固定）**：`singgcdn.singgnetworkcdn.com:443` —— VLESS + TLS + WebSocket 接入点；
+1. **入口（固定）**：`vpngate-entry.pages.dev:443` —— VLESS + TLS + WebSocket 接入点；
    SNI/Host 为 `snippet.edgeoneai.cc.cd`，TLS 指纹伪装 chrome。
 2. **出口（每行不同）**：`path` 中的
    `/fdip=sstp://vpn:vpn@{hostname}:{tcp_port}?ed=2560` —— 入口收到连接后，
@@ -381,7 +381,7 @@ vless://<UUID>@singgcdn.singgnetworkcdn.com:443?encryption=none&security=tls
 
 数据分三层流转：**原始库 → 有效库 → 订阅文件**。
 
-**主流水线 `.github/workflows/sync.yml`** —— 由 **GitHub Actions** 每 3 小时定时自动运行
+**主流水线 `.github/workflows/vpngate-daily.yml`** —— 由 **GitHub Actions** 每天 17:37（北京时间）定时自动运行
 （GitHub 原生 `schedule` 定时触发，也可在 Actions 页面手动触发 `workflow_dispatch`；
 `schedule` 为 best-effort，高负载时可能延迟）。单次运行依次执行：
 
@@ -404,7 +404,7 @@ vless://<UUID>@singgcdn.singgnetworkcdn.com:443?encryption=none&security=tls
 - **每周清理**（`prune.yml`，每周日 04:00 UTC）：用 `vpngate_tested.csv`
   覆盖 `vpngate.csv`，清除累积的下线节点，防止原始库无限膨胀。
 - 公开仓库的计划任务在 **60 天无提交时会被 GitHub 自动暂停**，
-  本仓库每 3 小时都有提交，因此不会触发该限制。
+  本仓库每天都有提交，因此不会触发该限制。
 
 ## ✅ 合规说明（GitHub 使用政策评估）
 
@@ -414,11 +414,11 @@ vless://<UUID>@singgcdn.singgnetworkcdn.com:443?encryption=none&security=tls
   单次检测约十几分钟、并发适度，符合 GitHub 可接受使用政策与
   Actions 使用条款。
 - 若未来 GitHub 调整政策或仓库收到警告，应优先降级检测频率
-  （如改为纯 TCP 连通性检测），必要时暂停 `sync.yml`。
+  （如改为纯 TCP 连通性检测），必要时暂停 `vpngate-daily.yml`。
 
 ## ⚠️ 风险提示
 
-1. **入口依赖第三方 CDN**：入口 `singgcdn.singgnetworkcdn.com`（SNI/Host
+1. **入口依赖第三方 CDN**：入口 `vpngate-entry.pages.dev`（SNI/Host
    `snippet.edgeoneai.cc.cd`）为第三方 CDN 转发服务，存在服务中断、封禁或
    条款限制风险（2026-10-24 ~ 10-27 曾因旧入口宕机导致订阅停更三天），请自行评估。
 2. **节点为志愿者提供**：VPNGate 中继由全球志愿者运行，随时上下线，
