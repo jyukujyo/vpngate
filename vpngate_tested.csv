@@ -1,672 +1,535 @@
 Country,Hostname,IP,Speed_Mbps,TCP_Port,IsResidential,FraudScore,ExitIP
-Korea Republic of,vpn258365250.opengw.net,115.91.247.102,199.36,1332,true,2,115.91.247.100
+Korea Republic of,vpn258365250.opengw.net,115.91.247.102,199.36,1332,,,
 Japan,vpn716187063.opengw.net,133.114.90.172,330.62,1632,true,2,133.114.90.172
-Korea Republic of,vpn813440287.opengw.net,119.196.23.11,544.10,1604,,,
-Japan,vpn615046637.opengw.net,202.225.61.190,120.45,1341,true,8,133.203.26.64
-Korea Republic of,vpn402044879.opengw.net,211.185.142.92,69.71,995,,,
 Japan,vpn473931202.opengw.net,183.86.87.204,346.48,1462,true,2,183.86.87.204
-Japan,vpn416390555.opengw.net,221.103.122.118,61.20,1204,true,1,221.103.122.118
-Japan,vpn152857105.opengw.net,222.6.221.181,216.17,1924,true,5,222.6.221.181
-Korea Republic of,vpn966533712.opengw.net,59.6.114.202,139.45,1941,true,4,59.6.114.202
-Korea Republic of,vpn715953533.opengw.net,118.42.53.222,38.58,995,true,4,220.90.237.122
-Japan,vpn750706241.opengw.net,118.106.8.247,330.78,1995,true,4,118.106.216.34
-Japan,vpn366166401.opengw.net,159.28.242.14,133.08,1817,true,2,159.28.242.14
-Korea Republic of,vpn457943270.opengw.net,175.198.244.29,26.06,1741,true,5,175.198.244.29
-Japan,vpn316730005.opengw.net,14.101.210.162,194.04,1235,true,2,14.101.210.162
-Japan,vpn780850191.opengw.net,221.241.238.36,65.23,1837,,,
-Japan,vpn337946909.opengw.net,60.132.214.64,94.53,1282,,,
-Japan,vpn297018533.opengw.net,60.134.112.16,204.18,1534,true,81,60.134.112.16
-Korea Republic of,vpn162822314.opengw.net,211.245.102.129,73.12,1672,true,4,211.245.102.129
-Grenada,diamondgnd.opengw.net,74.122.88.200,25.72,443,true,6,74.122.88.200
-Korea Republic of,vpn542106022.opengw.net,1.244.51.251,96.42,1537,true,28,1.244.51.251
-Italy,vpn398736484.opengw.net,45.89.183.66,13.56,1723,true,53,45.89.183.66
-Viet Nam,vpn842914014.opengw.net,58.186.22.184,158.82,1329,,,
-Korea Republic of,vpn135327885.opengw.net,211.245.208.181,92.29,1369,true,15,175.118.102.14
-Russian Federation,vpn353146232.opengw.net,212.164.214.213,318.23,1995,,,
 Japan,vpn683539447.opengw.net,61.25.149.161,98.01,1549,true,8,61.25.149.161
-Japan,vpn164481805.opengw.net,115.37.39.235,439.01,1726,true,57,115.37.39.235
+Korea Republic of,vpn966533712.opengw.net,59.6.114.202,139.45,1941,true,4,59.6.114.202
+Japan,vpn615046637.opengw.net,202.225.61.190,120.45,1341,true,8,133.203.26.64
+Korea Republic of,vpn457943270.opengw.net,175.198.244.29,26.06,1741,true,5,175.198.244.29
+Japan,vpn366166401.opengw.net,159.28.242.14,133.08,1817,true,2,159.28.242.14
+Japan,vpn416390555.opengw.net,221.103.122.118,61.20,1204,true,1,221.103.122.118
+Korea Republic of,vpn402044879.opengw.net,211.185.142.92,69.71,995,true,36,211.185.142.93
+Japan,vpn297018533.opengw.net,60.134.112.16,204.18,1534,true,81,60.134.112.16
+Korea Republic of,vpn542106022.opengw.net,1.244.51.251,96.42,1537,true,28,1.244.51.251
 Korea Republic of,vpn927416621.opengw.net,118.37.55.217,330.03,1951,true,5,118.37.55.217
-Japan,vpn244638209.opengw.net,180.147.195.218,761.33,1942,true,9,121.82.19.223
+Korea Republic of,vpn813440287.opengw.net,119.196.23.11,544.10,1604,,,
 Japan,vpn258242456.opengw.net,113.154.38.15,91.53,1659,true,39,113.154.38.15
-Korea Republic of,vpn928731604.opengw.net,221.154.201.165,241.37,1681,true,2,221.154.201.165
+Italy,vpn398736484.opengw.net,45.89.183.66,13.56,1723,true,53,45.89.183.66
+Korea Republic of,vpn715953533.opengw.net,118.42.53.222,38.58,995,,,
+Japan,vpn316730005.opengw.net,14.101.210.162,194.04,1235,true,2,14.101.210.162
+Japan,vpn750706241.opengw.net,118.106.8.247,330.78,1995,true,4,118.106.216.34
 Korea Republic of,vpn405907076.opengw.net,119.195.163.98,783.50,1387,true,3,119.195.163.98
+Korea Republic of,vpn928731604.opengw.net,221.154.201.165,241.37,1681,,,
+Viet Nam,vpn842914014.opengw.net,58.186.22.184,158.82,1329,true,34,183.80.218.11
+Grenada,diamondgnd.opengw.net,74.122.88.200,25.72,443,true,6,74.122.88.200
+Japan,vpn780850191.opengw.net,221.241.238.36,65.23,1837,true,75,221.241.238.36
+Japan,vpn152857105.opengw.net,222.6.221.181,216.17,1924,true,5,222.6.221.181
+Japan,vpn164481805.opengw.net,115.37.39.235,439.01,1726,true,56,115.37.39.235
+Japan,vpn337946909.opengw.net,60.132.214.64,94.53,1282,,,
+Korea Republic of,vpn135327885.opengw.net,211.245.208.181,92.29,1369,true,15,175.118.102.14
 Russian Federation,vpn397955876.opengw.net,5.143.90.142,329.47,1938,true,7,5.143.57.29
-Korea Republic of,vpn441293240.opengw.net,58.76.160.111,64.03,1471,false,13,58.76.160.111
 France,snmarron.opengw.net,45.152.19.83,112.14,992,true,8,45.152.19.83
-Korea Republic of,vpn974047537.opengw.net,222.116.131.2,94.68,995,true,9,175.212.24.234
 Japan,vpn490021382.opengw.net,125.9.221.85,674.59,1871,true,3,125.9.221.85
-Viet Nam,vpn516642203.opengw.net,42.116.188.94,84.04,1548,true,34,183.80.218.11
-Lithuania,vpn539804093.opengw.net,77.79.18.229,193.35,1974,true,3,77.79.18.229
-Japan,vpn389621244.opengw.net,124.219.147.24,45.63,1338,true,2,124.219.147.24
-Korea Republic of,vpn312291996.opengw.net,220.92.176.236,78.62,995,true,4,220.92.176.69
+Korea Republic of,vpn890391573.opengw.net,119.196.23.11,515.13,1755,true,8,119.196.23.11
 Korea Republic of,vpn269593454.opengw.net,1.214.177.206,409.94,1211,true,14,1.214.177.206
 Japan,vpn225306834.opengw.net,119.229.69.82,9.48,1935,true,7,58.189.110.188
-Japan,vpn817586559.opengw.net,153.200.131.48,395.48,1580,true,3,153.188.195.151
-Japan,vpn630461743.opengw.net,223.133.135.144,940.88,1378,,,
-Japan,vpn753279907.opengw.net,144.91.160.37,31.55,1877,true,7,144.91.160.37
-Latvia,vpn860205220.opengw.net,109.248.151.118,31.66,995,false,49,109.248.151.118
-Korea Republic of,vpn890391573.opengw.net,119.196.23.11,515.13,1755,true,8,119.196.23.11
-Viet Nam,vpn923730258.opengw.net,42.118.99.28,35.50,1343,,,
-Korea Republic of,vpn789825960.opengw.net,14.42.117.133,6.59,995,true,7,220.77.247.211
-Russian Federation,vpn283848438.opengw.net,79.105.31.243,95.67,1695,true,6,79.105.8.153
-Korea Republic of,vpn155510151.opengw.net,211.226.234.185,250.18,1674,true,7,211.226.234.185
+Japan,vpn223473667.opengw.net,60.75.38.101,88.56,1822,true,7,60.140.80.223
 Japan,vpn671350283.opengw.net,153.171.92.12,186.52,1820,true,1,153.180.74.157
-Japan,vpn927671187.opengw.net,153.171.92.12,210.08,1759,true,1,153.180.74.157
+Lithuania,vpn539804093.opengw.net,77.79.18.229,193.35,1974,true,3,77.79.18.229
+Viet Nam,vpn516642203.opengw.net,42.116.188.94,84.04,1548,true,34,183.80.218.11
+Japan,vpn753279907.opengw.net,144.91.160.37,31.55,1877,true,7,144.91.160.37
+Viet Nam,vpn923730258.opengw.net,42.118.99.28,35.50,1343,true,3,113.22.125.144
+Korea Republic of,vpn155510151.opengw.net,211.226.234.185,250.18,1674,true,7,211.226.234.185
 Japan,vpn462278742.opengw.net,115.37.56.228,54.05,1465,true,1,115.37.56.228
+Korea Republic of,vpn408435278.opengw.net,183.106.84.223,74.18,1418,true,2,183.106.84.223
 Viet Nam,vpn665155582.opengw.net,42.116.188.94,108.08,1337,true,34,183.80.218.11
 Japan,vpn255986013.opengw.net,218.219.153.118,358.43,1412,true,8,218.219.153.118
-Korea Republic of,vpn749475851.opengw.net,125.134.202.104,65.24,1921,true,6,125.134.202.104
-Russian Federation,vpn122714670.opengw.net,5.189.196.204,31.13,1283,false,11,5.189.196.204
-Korea Republic of,vpn799731089.opengw.net,121.185.107.63,76.11,995,true,8,61.81.51.19
-Japan,vpn223473667.opengw.net,60.75.38.101,88.56,1822,true,7,60.140.80.223
-Korea Republic of,vpn408435278.opengw.net,183.106.84.223,74.18,1418,,,
-Korea Republic of,vpn302973296.opengw.net,61.82.162.106,36.48,1333,true,7,61.82.162.106
-India,vpn359610091.opengw.net,103.172.220.133,174.73,995,true,20,103.172.220.133
-Korea Republic of,vpn385564263.opengw.net,218.147.228.233,137.09,995,true,5,218.147.228.145
 Korea Republic of,vpn606487832.opengw.net,112.172.121.216,26.65,995,true,24,112.172.121.216
-Viet Nam,vpn279190265.opengw.net,183.80.218.68,84.52,1901,true,34,183.80.218.11
+Korea Republic of,vpn749475851.opengw.net,125.134.202.104,65.24,1921,true,6,125.134.202.104
+Latvia,vpn860205220.opengw.net,109.248.151.118,31.66,995,false,49,109.248.151.118
+Japan,vpn927671187.opengw.net,153.171.92.12,210.08,1759,true,1,153.180.74.157
+Russian Federation,vpn353146232.opengw.net,212.164.214.213,318.23,1995,,,
 Korea Republic of,vpn144440524.opengw.net,121.139.53.139,84.18,995,true,4,121.139.54.121
-Japan,vpn284945165.opengw.net,211.14.226.154,139.53,1676,true,91,211.14.226.154
 Korea Republic of,vpn459624604.opengw.net,121.154.37.176,8.89,995,true,6,211.38.57.123
-Korea Republic of,vpn195809939.opengw.net,221.165.229.38,459.28,1632,true,7,221.165.229.38
+Japan,vpn284945165.opengw.net,211.14.226.154,139.53,1676,true,91,211.14.226.154
 Japan,vpn619352566.opengw.net,39.111.1.5,316.56,1498,true,2,39.111.1.5
-Japan,vpn933450169.opengw.net,106.153.7.87,404.12,1309,,,
+Korea Republic of,vpn195809939.opengw.net,221.165.229.38,459.28,1632,,,
+Japan,vpn933450169.opengw.net,106.153.7.87,404.12,1309,true,2,106.153.7.87
+Russian Federation,vpn122714670.opengw.net,5.189.196.204,31.13,1283,false,11,5.189.196.204
 Korea Republic of,vpn315315201.opengw.net,14.47.68.46,8.87,1215,true,6,14.47.68.46
-Japan,vpn480.opengw.net,110.163.147.209,254.24,5555,,,
-Japan,vpn757848378.opengw.net,59.129.4.77,504.95,1362,true,5,59.129.4.77
-Korea Republic of,vpn428888787.opengw.net,183.103.132.202,7.38,995,true,2,183.103.131.210
-Korea Republic of,vpn587535377.opengw.net,183.97.226.21,15.05,995,true,1,14.53.158.138
-Japan,vpn348942190.opengw.net,121.81.13.34,207.32,1449,true,2,121.84.48.147
-Korea Republic of,vpn226365648.opengw.net,175.214.151.148,97.03,1202,true,9,118.38.15.247
-Japan,vpn127203103.opengw.net,58.70.120.185,244.49,1621,true,3,119.230.108.83
-Japan,vpn591509589.opengw.net,113.154.67.10,377.62,1944,true,9,113.154.67.10
-Korea Republic of,vpn841769961.opengw.net,218.153.200.185,407.65,995,true,5,183.98.220.99
-Japan,vpn746169971.opengw.net,114.187.189.2,54.82,1806,,,
-Korea Republic of,vpn325202957.opengw.net,121.135.160.138,436.02,1772,true,8,121.135.160.138
-Japan,vpn595249968.opengw.net,175.129.84.161,487.64,1647,true,2,175.129.84.161
-Korea Republic of,vpn107768805.opengw.net,221.146.158.71,89.33,995,true,12,211.46.17.141
-Korea Republic of,vpn281352524.opengw.net,125.136.136.97,425.79,1821,true,2,125.136.136.60
+Japan,vpn591509589.opengw.net,113.154.67.10,377.62,1944,,,
+Russian Federation,vpn283848438.opengw.net,79.105.31.243,95.67,1695,true,6,79.105.8.153
 Japan,vpn254588575.opengw.net,159.28.242.14,471.94,1856,true,2,159.28.242.14
-Japan,vpn424009077.opengw.net,223.133.185.7,478.88,1568,true,8,131.213.225.241
+Korea Republic of,vpn428888787.opengw.net,183.103.132.202,7.38,995,true,2,183.103.131.210
+Japan,vpn757848378.opengw.net,59.129.4.77,504.95,1362,true,5,59.129.4.77
+Japan,vpn348942190.opengw.net,121.81.13.34,207.32,1449,true,2,121.84.48.147
+Korea Republic of,vpn587535377.opengw.net,183.97.226.21,15.05,995,true,1,14.53.158.138
+Japan,vpn127203103.opengw.net,58.70.120.185,244.49,1621,true,3,119.230.108.83
 Japan,vpn495179031.opengw.net,219.107.54.157,219.37,1426,true,4,119.244.114.221
-Russian Federation,vpn905705825.opengw.net,185.228.112.224,133.08,1439,,,
-Japan,vpn198732322.opengw.net,153.129.70.238,181.89,1312,true,6,153.170.49.78
-Korea Republic of,vpn176473285.opengw.net,220.94.193.86,782.13,995,true,6,124.80.212.102
-Korea Republic of,vpn831866080.opengw.net,61.73.152.142,463.07,995,true,1,119.192.140.171
-Japan,vpn857348997.opengw.net,59.135.18.252,342.31,1544,true,8,59.135.18.252
+Korea Republic of,vpn325202957.opengw.net,121.135.160.138,436.02,1772,true,8,121.135.160.138
+Korea Republic of,vpn107768805.opengw.net,221.146.158.71,89.33,995,true,12,211.46.17.141
+Korea Republic of,vpn226365648.opengw.net,175.214.151.148,97.03,1202,true,9,118.38.15.247
+Japan,vpn595249968.opengw.net,175.129.84.161,487.64,1647,true,2,175.129.84.161
+Korea Republic of,vpn281352524.opengw.net,125.136.136.97,425.79,1821,true,2,125.136.136.60
 Japan,vpn176878445.opengw.net,60.71.4.56,310.78,1393,,,
+Japan,vpn857348997.opengw.net,59.135.18.252,342.31,1544,true,8,59.135.18.252
+Japan,public-vpn-132.opengw.net,219.100.37.115,397.68,443,false,66,219.100.37.240
+Korea Republic of,vpn831866080.opengw.net,61.73.152.142,463.07,995,true,1,119.192.140.171
+Japan,public-vpn-146.opengw.net,219.100.37.94,529.57,443,false,82,219.100.37.238
+Korea Republic of,vpn176473285.opengw.net,220.94.193.86,782.13,995,true,6,124.80.212.102
+Japan,vpn198732322.opengw.net,153.129.70.238,181.89,1312,true,6,153.170.49.78
+Japan,public-vpn-119.opengw.net,219.100.37.113,303.73,443,false,66,219.100.37.240
 Korea Republic of,vpn595298283.opengw.net,58.120.119.140,76.52,995,true,13,1.247.231.142
-Japan,public-vpn-146.opengw.net,219.100.37.94,529.57,443,false,83,219.100.37.238
-Japan,public-vpn-132.opengw.net,219.100.37.115,397.68,443,false,67,219.100.37.240
-Korea Republic of,vpn783575401.opengw.net,119.195.254.240,345.49,1414,true,13,121.159.190.20
 Japan,public-vpn-49.opengw.net,219.100.37.15,801.83,443,false,52,219.100.37.233
-Japan,vpn599313834.opengw.net,125.51.57.36,545.28,1807,true,4,125.51.46.134
-Japan,public-vpn-261.opengw.net,219.100.37.192,500.34,443,false,48,219.100.37.244
+Korea Republic of,vpn783575401.opengw.net,119.195.254.240,345.49,1414,true,13,121.159.190.20
+Viet Nam,vpn279190265.opengw.net,183.80.218.68,84.52,1901,,,
 Japan,public-vpn-57.opengw.net,219.100.37.21,354.19,443,false,64,219.100.37.234
-Japan,public-vpn-119.opengw.net,219.100.37.113,303.73,443,false,67,219.100.37.240
-Japan,public-vpn-223.opengw.net,219.100.37.199,334.20,443,false,63,219.100.37.245
 Korea Republic of,vpn515466287.opengw.net,218.148.157.75,66.60,1441,true,10,218.148.157.75
-Japan,vpn291090802.opengw.net,118.104.189.130,836.22,1878,true,8,118.104.178.171
-Russian Federation,vpn146691784.opengw.net,5.164.131.232,131.16,1393,true,3,5.165.46.168
-Japan,public-vpn-122.opengw.net,219.100.37.62,264.13,443,false,73,219.100.37.236
-Japan,public-vpn-159.opengw.net,219.100.37.112,395.68,443,false,86,219.100.37.239
+Japan,vpn599313834.opengw.net,125.51.57.36,545.28,1807,true,4,125.51.46.134
+Japan,vpn291090802.opengw.net,118.104.189.130,836.22,1878,,,
 Japan,public-vpn-79.opengw.net,219.100.37.27,193.40,443,false,64,219.100.37.234
-Korea Republic of,vpn535457630.opengw.net,49.174.213.183,99.89,1757,,,
-Japan,public-vpn-257.opengw.net,219.100.37.208,885.76,443,false,63,219.100.37.245
-Japan,vpn413896691.opengw.net,59.129.41.98,835.70,1472,,,
-Japan,public-vpn-185.opengw.net,219.100.37.193,185.78,443,false,63,219.100.37.245
-Japan,public-vpn-68.opengw.net,219.100.37.17,180.58,443,false,64,219.100.37.234
-Japan,public-vpn-148.opengw.net,219.100.37.107,127.85,443,false,86,219.100.37.239
-Japan,public-vpn-102.opengw.net,219.100.37.32,370.48,443,false,64,219.100.37.234
+Japan,vpn413896691.opengw.net,59.129.41.98,835.70,1472,true,89,59.129.41.98
+Japan,public-vpn-223.opengw.net,219.100.37.199,334.20,443,false,62,219.100.37.245
+Japan,public-vpn-159.opengw.net,219.100.37.112,395.68,443,false,86,219.100.37.239
+Korea Republic of,vpn535457630.opengw.net,49.174.213.183,99.89,1757,true,1,49.174.213.183
+Japan,public-vpn-122.opengw.net,219.100.37.62,264.13,443,false,73,219.100.37.236
 Japan,public-vpn-113.opengw.net,219.100.37.100,253.27,443,false,86,219.100.37.239
-Japan,public-vpn-206.opengw.net,219.100.37.165,156.86,443,false,67,219.100.37.243
-Japan,public-vpn-156.opengw.net,219.100.37.95,233.55,443,false,83,219.100.37.238
-Japan,public-vpn-66.opengw.net,219.100.37.52,230.71,443,false,73,219.100.37.236
-Japan,public-vpn-164.opengw.net,219.100.37.128,296.87,443,false,67,219.100.37.240
+Japan,public-vpn-261.opengw.net,219.100.37.192,500.34,443,false,48,219.100.37.244
+Russian Federation,vpn146691784.opengw.net,5.164.131.232,131.16,1393,true,3,5.165.46.168
+Japan,public-vpn-102.opengw.net,219.100.37.32,370.48,443,false,64,219.100.37.234
+Japan,public-vpn-156.opengw.net,219.100.37.95,233.55,443,false,82,219.100.37.238
+Japan,public-vpn-164.opengw.net,219.100.37.128,296.87,443,false,66,219.100.37.240
+Japan,public-vpn-148.opengw.net,219.100.37.107,127.85,443,false,86,219.100.37.239
+Japan,public-vpn-185.opengw.net,219.100.37.193,185.78,443,false,62,219.100.37.245
 Japan,public-vpn-39.opengw.net,219.100.37.3,237.58,443,false,52,219.100.37.233
-Japan,vpn900652980.opengw.net,14.3.225.237,189.73,1912,true,5,14.3.232.90
-Japan,vpn291007099.opengw.net,126.28.197.208,47.38,1522,,,
+Japan,public-vpn-66.opengw.net,219.100.37.52,230.71,443,false,73,219.100.37.236
+Japan,vpn480.opengw.net,110.163.147.209,254.24,5555,,,
 Japan,public-vpn-44.opengw.net,219.100.37.8,182.75,443,false,52,219.100.37.233
-Japan,public-vpn-40.opengw.net,219.100.37.4,184.70,443,false,52,219.100.37.233
-Korea Republic of,vpn154861873.opengw.net,59.27.95.241,14.88,995,true,4,183.107.123.109
-Japan,vpn641842128.opengw.net,60.145.163.19,77.92,1541,true,2,60.145.163.19
 Japan,public-vpn-104.opengw.net,219.100.37.58,124.87,443,false,73,219.100.37.236
-Japan,public-vpn-118.opengw.net,219.100.37.87,183.02,443,false,83,219.100.37.238
-Japan,public-vpn-221.opengw.net,219.100.37.184,211.51,443,,,
+Korea Republic of,vpn154861873.opengw.net,59.27.95.241,14.88,995,true,4,183.107.123.109
 Japan,vpn590952084.opengw.net,27.92.196.60,962.93,1241,true,8,27.92.196.60
-Japan,public-vpn-231.opengw.net,219.100.37.188,162.12,443,false,48,219.100.37.244
-Japan,public-vpn-133.opengw.net,219.100.37.91,163.58,443,false,83,219.100.37.238
-Japan,public-vpn-200.opengw.net,219.100.37.213,170.50,443,false,77,219.100.37.246
+Japan,public-vpn-118.opengw.net,219.100.37.87,183.02,443,false,82,219.100.37.238
+Japan,public-vpn-133.opengw.net,219.100.37.91,163.58,443,false,82,219.100.37.238
 Japan,public-vpn-197.opengw.net,219.100.37.211,179.08,443,false,77,219.100.37.246
-Japan,public-vpn-58.opengw.net,219.100.37.49,361.23,443,false,73,219.100.37.236
-Japan,public-vpn-258.opengw.net,219.100.37.190,162.38,443,false,48,219.100.37.244
-Japan,public-vpn-152.opengw.net,219.100.37.96,197.69,443,false,83,219.100.37.238
-Japan,public-vpn-138.opengw.net,219.100.37.117,209.79,443,,,
-Korea Republic of,vpn780412633.opengw.net,183.97.153.219,48.13,1232,true,5,183.97.153.219
-Japan,public-vpn-229.opengw.net,219.100.37.217,144.07,443,false,77,219.100.37.246
+Japan,public-vpn-40.opengw.net,219.100.37.4,184.70,443,false,52,219.100.37.233
+Japan,public-vpn-221.opengw.net,219.100.37.184,211.51,443,false,48,219.100.37.244
+Japan,public-vpn-152.opengw.net,219.100.37.96,197.69,443,false,82,219.100.37.238
 Japan,public-vpn-71.opengw.net,219.100.37.25,170.32,443,false,64,219.100.37.234
-Korea Republic of,vpn368694634.opengw.net,221.144.30.91,334.02,1545,true,1,221.144.30.91
-Korea Republic of,vpn629011193.opengw.net,14.56.100.211,82.16,1642,true,5,14.56.100.211
 Japan,public-vpn-211.opengw.net,219.100.37.168,137.80,443,false,67,219.100.37.243
-Japan,public-vpn-215.opengw.net,219.100.37.174,204.09,443,false,67,219.100.37.243
+Japan,public-vpn-258.opengw.net,219.100.37.190,162.38,443,false,48,219.100.37.244
+Korea Republic of,vpn780412633.opengw.net,183.97.153.219,48.13,1232,true,5,183.97.153.219
+Japan,public-vpn-138.opengw.net,219.100.37.117,209.79,443,false,66,219.100.37.240
+Korea Republic of,vpn368694634.opengw.net,221.144.30.91,334.02,1545,true,1,221.144.30.91
+Japan,vpn497910382.opengw.net,175.129.117.170,812.54,1213,true,4,175.129.117.170
+Japan,public-vpn-200.opengw.net,219.100.37.213,170.50,443,false,77,219.100.37.246
 Japan,public-vpn-61.opengw.net,219.100.37.51,230.53,443,false,73,219.100.37.236
 Korea Republic of,vpn141353891.opengw.net,211.44.188.45,884.60,1632,true,4,211.44.188.45
-Japan,vpn781255925.opengw.net,153.203.240.196,109.68,1674,true,8,153.195.119.232
-Japan,public-vpn-255.opengw.net,219.100.37.224,228.59,443,false,77,219.100.37.246
-Japan,vpn497910382.opengw.net,175.129.117.170,812.54,1213,,,
-Japan,public-vpn-198.opengw.net,219.100.37.178,479.87,443,,,
-Japan,public-vpn-208.opengw.net,219.100.37.166,175.77,443,false,67,219.100.37.243
-Korea Republic of,vpn812677596.opengw.net,221.167.26.145,70.09,995,true,6,61.83.40.229
 Japan,public-vpn-205.opengw.net,219.100.37.214,141.35,443,false,77,219.100.37.246
-Japan,public-vpn-225.opengw.net,219.100.37.219,155.25,443,false,77,219.100.37.246
-Japan,public-vpn-237.opengw.net,219.100.37.203,176.74,443,false,63,219.100.37.245
-Japan,public-vpn-97.opengw.net,219.100.37.83,212.43,443,false,83,219.100.37.238
-Japan,public-vpn-158.opengw.net,219.100.37.123,147.35,443,false,67,219.100.37.240
-Japan,public-vpn-186.opengw.net,219.100.37.163,221.98,443,false,67,219.100.37.243
+Japan,public-vpn-198.opengw.net,219.100.37.178,479.87,443,false,48,219.100.37.244
+Japan,public-vpn-229.opengw.net,219.100.37.217,144.07,443,false,77,219.100.37.246
+Japan,public-vpn-206.opengw.net,219.100.37.165,156.86,443,,,
+Japan,public-vpn-158.opengw.net,219.100.37.123,147.35,443,false,66,219.100.37.240
 Japan,public-vpn-153.opengw.net,219.100.37.109,152.12,443,false,86,219.100.37.239
-Russian Federation,vpn266997445.opengw.net,217.144.174.117,28.91,1544,false,20,217.144.174.117
 Japan,public-vpn-114.opengw.net,219.100.37.60,122.96,443,false,73,219.100.37.236
-Korea Republic of,vpn231526020.opengw.net,211.224.74.65,25.70,1783,true,5,211.224.74.65
-Japan,public-vpn-50.opengw.net,219.100.37.14,256.18,443,false,52,219.100.37.233
-Japan,public-vpn-117.opengw.net,219.100.37.61,168.25,443,false,73,219.100.37.236
-Japan,public-vpn-48.opengw.net,219.100.37.12,182.86,443,,,
+Japan,public-vpn-237.opengw.net,219.100.37.203,176.74,443,false,62,219.100.37.245
 Japan,public-vpn-184.opengw.net,219.100.37.162,241.26,443,false,67,219.100.37.243
-Japan,public-vpn-213.opengw.net,219.100.37.200,154.31,443,false,63,219.100.37.245
-Japan,public-vpn-210.opengw.net,219.100.37.198,133.37,443,false,63,219.100.37.245
-Japan,public-vpn-64.opengw.net,219.100.37.23,137.63,443,,,
+Japan,public-vpn-48.opengw.net,219.100.37.12,182.86,443,false,52,219.100.37.233
+Japan,public-vpn-117.opengw.net,219.100.37.61,168.25,443,false,73,219.100.37.236
+Japan,public-vpn-208.opengw.net,219.100.37.166,175.77,443,false,67,219.100.37.243
+Japan,public-vpn-50.opengw.net,219.100.37.14,256.18,443,false,52,219.100.37.233
 Korea Republic of,vpn905823011.opengw.net,14.52.56.171,101.79,995,true,3,121.133.123.215
-Korea Republic of,vpn141739010.opengw.net,61.73.137.48,33.35,1386,true,8,61.73.137.48
-Japan,vpn614343992.opengw.net,126.91.218.92,251.64,1270,true,5,126.91.218.92
-Japan,vpn520819692.opengw.net,219.124.192.109,895.48,1891,false,13,180.200.9.132
+Japan,public-vpn-231.opengw.net,219.100.37.188,162.12,443,,,
 Japan,public-vpn-108.opengw.net,219.100.37.98,288.99,443,false,86,219.100.37.239
-Korea Republic of,vpn916638706.opengw.net,183.96.50.79,106.91,995,true,9,125.129.92.68
-Japan,public-vpn-41.opengw.net,219.100.37.5,163.11,443,false,52,219.100.37.233
+Korea Republic of,vpn141739010.opengw.net,61.73.137.48,33.35,1386,true,8,61.73.137.48
 Japan,public-vpn-81.opengw.net,219.100.37.28,179.74,443,false,64,219.100.37.234
-Japan,public-vpn-82.opengw.net,219.100.37.54,160.51,443,false,73,219.100.37.236
-Japan,public-vpn-105.opengw.net,219.100.37.85,171.24,443,,,
-Japan,public-vpn-203.opengw.net,219.100.37.164,157.84,443,false,67,219.100.37.243
-Japan,vpn227553496.opengw.net,203.179.200.136,33.27,1905,true,13,115.124.224.29
-Japan,public-vpn-155.opengw.net,219.100.37.110,192.93,443,false,86,219.100.37.239
-Russian Federation,vpn784936965.opengw.net,109.94.14.220,20.56,1776,true,3,176.109.39.22
+Japan,vpn520819692.opengw.net,219.124.192.109,895.48,1891,false,13,180.200.9.132
+Japan,public-vpn-105.opengw.net,219.100.37.85,171.24,443,false,82,219.100.37.238
+Russian Federation,vpn266997445.opengw.net,217.144.174.117,28.91,1544,false,20,217.144.174.117
+Korea Republic of,vpn916638706.opengw.net,183.96.50.79,106.91,995,true,9,125.129.92.68
 Korea Republic of,vpn989441931.opengw.net,42.82.190.232,34.17,1280,true,5,42.82.190.232
-Japan,vpn374031107.opengw.net,111.217.174.43,945.31,1896,true,1,111.217.174.43
-Japan,public-vpn-85.opengw.net,219.100.37.81,689.00,443,false,83,219.100.37.238
-Korea Republic of,vpn705444347.opengw.net,222.100.67.3,404.03,995,true,0,218.148.147.47
-Japan,public-vpn-95.opengw.net,219.100.37.97,455.03,443,,,
+Japan,public-vpn-85.opengw.net,219.100.37.81,689.00,443,false,82,219.100.37.238
 Japan,public-vpn-46.opengw.net,219.100.37.10,246.22,443,false,52,219.100.37.233
-Japan,public-vpn-196.opengw.net,219.100.37.194,300.41,443,false,63,219.100.37.245
+Japan,public-vpn-147.opengw.net,219.100.37.119,147.03,443,false,66,219.100.37.240
+Japan,public-vpn-95.opengw.net,219.100.37.97,455.03,443,false,86,219.100.37.239
+Japan,public-vpn-82.opengw.net,219.100.37.54,160.51,443,false,73,219.100.37.236
 Japan,public-vpn-52.opengw.net,219.100.37.16,199.31,443,false,52,219.100.37.233
-Japan,public-vpn-147.opengw.net,219.100.37.119,147.03,443,,,
-Japan,public-vpn-161.opengw.net,219.100.37.122,207.58,443,false,67,219.100.37.240
-Japan,public-vpn-228.opengw.net,219.100.37.220,130.96,443,false,77,219.100.37.246
-Japan,public-vpn-239.opengw.net,219.100.37.189,260.58,443,false,48,219.100.37.244
 Japan,vpn947610909.opengw.net,126.235.87.202,161.18,5555,true,3,126.235.87.202
+Japan,public-vpn-161.opengw.net,219.100.37.122,207.58,443,false,66,219.100.37.240
+Japan,public-vpn-225.opengw.net,219.100.37.219,155.25,443,,,
 Japan,vpn933716554.opengw.net,27.139.175.119,76.66,1954,true,0,27.139.175.119
-Japan,vpn564633118.opengw.net,111.168.189.45,45.35,1476,true,4,119.242.143.93
-Japan,vpn591932658.opengw.net,126.78.142.9,83.35,1484,,,
-Japan,public-vpn-242.opengw.net,219.100.37.186,242.98,443,false,48,219.100.37.244
+Japan,public-vpn-186.opengw.net,219.100.37.163,221.98,443,,,
+Japan,public-vpn-213.opengw.net,219.100.37.200,154.31,443,,,
+Japan,public-vpn-210.opengw.net,219.100.37.198,133.37,443,,,
+Japan,public-vpn-64.opengw.net,219.100.37.23,137.63,443,,,
 Korea Republic of,vpn732341338.opengw.net,220.123.97.183,427.43,1831,true,3,220.123.97.183
 Korea Republic of,vpn304788922.opengw.net,14.35.220.228,488.21,1543,true,0,14.35.220.228
-Korea Republic of,vpn272683274.opengw.net,121.131.235.173,416.83,1418,true,3,121.131.235.173
-Japan,vpn942380032.opengw.net,126.47.102.239,347.56,1347,,,
 Korea Republic of,vpn286627027.opengw.net,221.141.72.58,169.25,995,true,2,221.141.72.58
-Korea Republic of,vpn850076919.opengw.net,121.159.23.226,96.71,995,true,25,121.159.25.125
 Korea Republic of,vpn807573737.opengw.net,124.111.152.70,94.31,1463,true,2,124.111.152.70
+Korea Republic of,vpn850076919.opengw.net,121.159.23.226,96.71,995,true,25,121.159.25.125
 Korea Republic of,vpn234753899.opengw.net,222.109.56.124,94.37,995,true,2,221.146.112.78
 Korea Republic of,vpn568011192.opengw.net,112.160.133.229,93.49,1570,true,3,112.160.133.110
-Korea Republic of,vpn906301772.opengw.net,49.246.20.196,83.34,1507,,,
-Korea Republic of,vpn690204256.opengw.net,125.136.201.125,56.86,1436,true,1,125.136.201.125
-Korea Republic of,vpn940221145.opengw.net,125.128.131.156,73.13,1494,true,18,125.128.131.156
-Russian Federation,vpn250254447.opengw.net,5.134.220.26,42.02,1362,false,43,5.134.220.26
-Korea Republic of,vpn784219240.opengw.net,61.98.225.39,55.32,1525,true,8,61.98.225.39
-Korea Republic of,vpn527937130.opengw.net,14.42.74.165,42.40,1782,true,5,14.42.74.165
-Korea Republic of,vpn289683841.opengw.net,59.7.79.215,37.18,995,true,4,14.38.129.116
+Korea Republic of,vpn289683841.opengw.net,59.7.79.215,37.18,995,,,
+Japan,public-vpn-196.opengw.net,219.100.37.194,300.41,443,false,62,219.100.37.245
 Korea Republic of,vpn610033625.opengw.net,59.17.93.41,34.27,995,true,5,211.38.177.21
-Croatia (LOCAL Name: Hrvatska),vpn265277249.opengw.net,150.40.105.9,210.02,443,false,62,150.40.105.9
-Korea Republic of,vpn702836191.opengw.net,220.74.100.9,30.45,1927,true,8,220.74.100.9
-Croatia (LOCAL Name: Hrvatska),vpn193250002.opengw.net,150.40.105.6,196.28,443,false,67,150.40.105.6
+Korea Republic of,vpn690204256.opengw.net,125.136.201.125,56.86,1436,true,1,125.136.201.125
+Korea Republic of,vpn527937130.opengw.net,14.42.74.165,42.40,1782,true,5,14.42.74.165
+Russian Federation,vpn250254447.opengw.net,5.134.220.26,42.02,1362,false,43,5.134.220.26
 Japan,vpn356607128.opengw.net,180.198.151.58,978.65,1617,true,0,180.198.151.58
-Japan,public-vpn-142.opengw.net,219.100.37.114,459.38,443,false,67,219.100.37.240
-Japan,public-vpn-38.opengw.net,219.100.37.2,399.18,443,false,52,219.100.37.233
-Thailand,vpn859010009.opengw.net,49.48.93.75,627.43,1397,true,40,223.206.48.169
+Korea Republic of,vpn702836191.opengw.net,220.74.100.9,30.45,1927,true,8,220.74.100.9
 Japan,public-vpn-90.opengw.net,219.100.37.55,176.21,443,false,73,219.100.37.236
-Japan,vpn935956948.opengw.net,183.77.114.224,249.49,1723,true,2,183.77.114.224
+Japan,vpn339013576.opengw.net,153.134.150.194,184.59,1397,true,48,153.134.150.194
 Japan,public-vpn-100.opengw.net,219.100.37.57,151.90,443,false,73,219.100.37.236
-Japan,vpn433650989.opengw.net,114.19.166.236,84.34,1903,,,
 Japan,vpn285486729.opengw.net,116.82.239.43,242.29,1291,,,
-Japan,vpn339013576.opengw.net,153.134.150.194,184.59,1397,true,49,153.134.150.194
-Japan,public-vpn-238.opengw.net,219.100.37.205,260.34,443,false,63,219.100.37.245
-Japan,public-vpn-259.opengw.net,219.100.37.176,238.53,443,false,67,219.100.37.243
-Japan,public-vpn-236.opengw.net,219.100.37.191,235.12,443,false,48,219.100.37.244
-Japan,public-vpn-218.opengw.net,219.100.37.187,198.55,443,false,48,219.100.37.244
-Japan,vpn851348410.opengw.net,60.95.67.209,233.13,1241,true,5,60.95.67.209
-Japan,vpn407455019.opengw.net,126.4.184.123,29.41,1679,true,8,126.4.184.123
-Korea Republic of,vpn301041593.opengw.net,147.47.146.250,222.76,995,false,62,147.47.146.187
+Croatia (LOCAL Name: Hrvatska),vpn265277249.opengw.net,150.40.105.9,210.02,443,false,62,150.40.105.9
+Croatia (LOCAL Name: Hrvatska),vpn193250002.opengw.net,150.40.105.6,196.28,443,false,67,150.40.105.6
+Japan,vpn935956948.opengw.net,183.77.114.224,249.49,1723,true,2,183.77.114.224
+Japan,vpn433650989.opengw.net,114.19.166.236,84.34,1903,true,5,114.19.166.236
+Japan,public-vpn-239.opengw.net,219.100.37.189,260.58,443,false,48,219.100.37.244
 Korea Republic of,vpn685945931.opengw.net,183.98.22.140,152.08,1810,true,6,183.98.22.140
+Japan,vpn942380032.opengw.net,126.47.102.239,347.56,1347,,,
+Korea Republic of,vpn301041593.opengw.net,147.47.146.250,222.76,995,false,62,147.47.146.187
+Thailand,vpn859010009.opengw.net,49.48.93.75,627.43,1397,true,40,223.206.48.169
+Korea Republic of,vpn931099694.opengw.net,61.80.125.172,83.04,995,true,4,220.80.107.133
 Korea Republic of,vpn677195097.opengw.net,121.160.178.247,285.91,1903,true,1,121.160.178.247
 Korea Republic of,vpn121187015.opengw.net,58.234.64.220,79.38,1713,true,5,58.234.64.220
-Korea Republic of,vpn931099694.opengw.net,61.80.125.172,83.04,995,true,4,220.80.107.133
-Hong Kong,vpn187430919.opengw.net,203.218.157.151,431.04,995,true,8,42.2.174.56
-Japan,vpn291636652.opengw.net,121.84.199.27,974.28,1308,true,5,121.85.220.47
+Japan,vpn407455019.opengw.net,126.4.184.123,29.41,1679,true,8,126.4.184.123
 Japan,vpn561558391.opengw.net,175.135.210.151,735.71,1869,true,2,175.135.210.151
-United States,vpn763552672.opengw.net,50.24.129.93,13.80,1597,true,0,59.25.244.49
-Japan,public-vpn-253.opengw.net,219.100.37.207,336.76,443,false,63,219.100.37.245
-Japan,public-vpn-157.opengw.net,219.100.37.111,299.49,443,false,86,219.100.37.239
-Japan,vpn647733840.opengw.net,153.171.20.231,195.96,1549,true,3,180.11.241.110
-Japan,vpn400000498.opengw.net,153.171.20.231,200.18,1237,true,3,180.11.241.110
-Japan,public-vpn-192.opengw.net,219.100.37.209,278.28,443,false,77,219.100.37.246
-Japan,vpn611290657.opengw.net,143.90.77.109,75.69,1555,,,
+Japan,vpn647733840.opengw.net,153.171.20.231,195.96,1549,true,1,180.11.225.38
 Japan,vpn658377030.opengw.net,114.19.189.11,76.76,1970,true,4,114.19.189.11
-Japan,vpn766662555.opengw.net,125.102.114.50,0.41,995,true,7,125.102.114.78
-Korea Republic of,vpn271901051.opengw.net,121.142.148.62,380.86,995,,,
-Japan,vpn330446180.opengw.net,61.11.157.161,27.61,1542,true,1,61.11.157.161
-Japan,public-vpn-194.opengw.net,219.100.37.210,614.62,443,false,77,219.100.37.246
-Korea Republic of,vpn197312827.opengw.net,121.156.82.27,197.20,1648,,,
-Korea Republic of,vpn578383011.opengw.net,14.48.46.8,76.15,1532,,,
-Korea Republic of,vpn151336198.opengw.net,183.97.71.143,101.65,1716,true,7,183.97.71.143
-Korea Republic of,vpn937509069.opengw.net,211.192.121.223,72.28,995,,,
-Japan,vpn393849744.opengw.net,60.108.221.44,64.66,1903,true,8,60.108.221.44
+Japan,public-vpn-236.opengw.net,219.100.37.191,235.12,443,false,48,219.100.37.244
+Japan,vpn400000498.opengw.net,153.171.20.231,200.18,1237,true,1,180.11.225.38
+Japan,public-vpn-218.opengw.net,219.100.37.187,198.55,443,false,48,219.100.37.244
+Korea Republic of,vpn197312827.opengw.net,121.156.82.27,197.20,1648,true,10,121.156.82.27
+Japan,vpn611290657.opengw.net,143.90.77.109,75.69,1555,true,9,39.3.141.120
 Korea Republic of,vpn260016517.opengw.net,121.186.186.97,57.67,1295,true,6,121.186.186.97
-Korea Republic of,vpn167045861.opengw.net,125.133.90.78,68.75,995,true,19,211.197.21.160
-Japan,vpn400535836.opengw.net,36.12.244.203,1543.70,1916,,,
-Japan,vpn313136357.opengw.net,118.156.137.250,980.47,1253,true,3,118.156.137.250
-Viet Nam,vpn659695771.opengw.net,1.53.205.241,512.17,1419,true,3,1.53.205.241
+Korea Republic of,vpn937509069.opengw.net,211.192.121.223,72.28,995,true,79,222.121.5.240
+Korea Republic of,vpn271901051.opengw.net,121.142.148.62,380.86,995,true,17,112.172.66.114
+Japan,public-vpn-157.opengw.net,219.100.37.111,299.49,443,false,86,219.100.37.239
+Korea Republic of,vpn151336198.opengw.net,183.97.71.143,101.65,1716,true,7,183.97.71.143
+Japan,public-vpn-38.opengw.net,219.100.37.2,399.18,443,,,
+Japan,vpn393849744.opengw.net,60.108.221.44,64.66,1903,true,8,60.108.221.44
+Japan,vpn400535836.opengw.net,36.12.244.203,1543.70,1916,true,5,36.12.244.203
 Japan,public-vpn-88.opengw.net,219.100.37.30,229.53,443,false,64,219.100.37.234
 Japan,public-vpn-94.opengw.net,219.100.37.56,277.07,443,false,73,219.100.37.236
-Japan,public-vpn-47.opengw.net,219.100.37.11,214.37,443,false,52,219.100.37.233
-Japan,public-vpn-74.opengw.net,219.100.37.26,251.64,443,false,64,219.100.37.234
-Japan,vpn273687459.opengw.net,59.84.73.140,97.13,1510,true,2,59.84.73.140
 Japan,vpn162046654.opengw.net,180.147.73.184,91.64,1282,true,4,180.147.73.184
-Japan,vpn184169581.opengw.net,180.220.76.42,611.84,1713,true,5,219.115.218.14
+Japan,vpn313136357.opengw.net,118.156.137.250,980.47,1253,true,3,118.156.137.250
+Japan,public-vpn-74.opengw.net,219.100.37.26,251.64,443,false,64,219.100.37.234
+Japan,public-vpn-47.opengw.net,219.100.37.11,214.37,443,false,52,219.100.37.233
+Japan,public-vpn-253.opengw.net,219.100.37.207,336.76,443,false,62,219.100.37.245
 Japan,vpn196889402.opengw.net,180.16.35.7,276.28,1896,true,6,180.16.35.7
-Japan,vpn718820171.opengw.net,210.239.247.25,72.90,1399,true,2,210.239.247.25
-Japan,public-vpn-240.opengw.net,219.100.37.216,504.16,443,false,77,219.100.37.246
-Japan,vpn616337766.opengw.net,61.245.205.8,23.54,1914,true,5,61.245.205.8
-Japan,public-vpn-214.opengw.net,219.100.37.204,231.73,443,,,
+Japan,public-vpn-194.opengw.net,219.100.37.210,614.62,443,false,77,219.100.37.246
 Korea Republic of,vpn259344405.opengw.net,121.129.61.138,606.34,1952,true,10,121.129.61.138
 Korea Republic of,vpn466239180.opengw.net,110.15.2.128,86.80,1922,,,
+Japan,vpn718820171.opengw.net,210.239.247.25,72.90,1399,true,2,210.239.247.25
+Viet Nam,vpn659695771.opengw.net,1.53.205.241,512.17,1419,,,
 Korea Republic of,vpn341830510.opengw.net,14.42.238.98,630.47,995,true,6,121.144.235.86
-Korea Republic of,vpn708024241.opengw.net,49.173.24.52,417.74,1937,,,
-Korea Republic of,vpn827848352.opengw.net,125.132.14.5,572.30,1442,true,2,125.132.14.5
-Korea Republic of,vpn910521548.opengw.net,210.113.75.95,48.69,995,,,
-Korea Republic of,vpn887819705.opengw.net,59.14.89.41,425.80,1902,true,6,59.14.89.41
-Korea Republic of,vpn400963391.opengw.net,210.104.96.99,188.66,1342,true,5,210.104.96.99
-United States,vpn938138407.opengw.net,98.176.195.140,127.36,1813,true,0,98.176.195.140
 Korea Republic of,vpn532724065.opengw.net,121.130.27.107,28.04,1321,true,1,121.130.27.107
-Russian Federation,vpn563278880.opengw.net,185.175.16.96,30.46,995,true,12,185.175.16.96
-Japan,public-vpn-145.opengw.net,219.100.37.118,506.09,443,false,67,219.100.37.240
-Japan,public-vpn-123.opengw.net,219.100.37.89,276.88,443,false,83,219.100.37.238
-Japan,vpn578034962.opengw.net,133.218.25.217,520.92,1702,,,
 Japan,vpn463711899.opengw.net,223.132.252.176,157.17,1551,true,4,223.132.252.176
-Japan,vpn296868172.opengw.net,133.149.88.4,129.31,1489,true,3,133.149.88.4
+Korea Republic of,vpn827848352.opengw.net,125.132.14.5,572.30,1442,true,2,125.132.14.5
+Korea Republic of,vpn887819705.opengw.net,59.14.89.41,425.80,1902,true,6,59.14.89.41
+Korea Republic of,vpn910521548.opengw.net,210.113.75.95,48.69,995,true,21,210.113.75.76
+Japan,public-vpn-214.opengw.net,219.100.37.204,231.73,443,false,62,219.100.37.245
+Japan,public-vpn-123.opengw.net,219.100.37.89,276.88,443,false,82,219.100.37.238
 Korea Republic of,vpn239949919.opengw.net,182.218.30.43,779.58,995,true,1,182.218.30.18
+Korea Republic of,vpn309937355.opengw.net,118.34.249.198,282.11,995,true,6,118.34.249.240
+Korea Republic of,vpn893972689.opengw.net,121.186.118.191,255.35,1934,true,2,121.186.118.191
+Japan,vpn844197835.opengw.net,180.198.34.232,789.46,1411,true,5,180.198.2.111
 United States,vpn820407497.opengw.net,47.195.203.102,111.70,1258,true,5,47.195.203.102
+Japan,vpn110472687.opengw.net,36.12.228.153,853.21,1418,true,40,36.12.228.153
 Korea Republic of,vpn740752971.opengw.net,211.251.32.83,465.64,1782,true,3,211.251.32.83
 Korea Republic of,vpn391081576.opengw.net,59.14.4.81,330.19,1995,true,8,59.14.4.81
-Korea Republic of,vpn893972689.opengw.net,121.186.118.191,255.35,1934,true,2,121.186.118.191
-Korea Republic of,vpn309937355.opengw.net,118.34.249.198,282.11,995,true,5,118.34.249.198
-Korea Republic of,vpn629849233.opengw.net,175.196.148.199,126.16,995,true,7,175.196.148.104
-Russian Federation,vpn677645427.opengw.net,87.103.202.90,360.28,1869,true,15,87.103.202.90
-Ukraine,vpn599690811.opengw.net,109.254.15.176,31.01,1275,true,5,109.254.15.176
-Japan,public-vpn-251.opengw.net,219.100.37.223,856.36,443,,,
-Japan,vpn110472687.opengw.net,36.12.228.153,853.21,1418,,,
-Japan,vpn844197835.opengw.net,180.198.34.232,789.46,1411,true,5,180.198.2.111
+Japan,public-vpn-145.opengw.net,219.100.37.118,506.09,443,false,66,219.100.37.240
+Japan,public-vpn-192.opengw.net,219.100.37.209,278.28,443,false,77,219.100.37.246
 Japan,public-vpn-111.opengw.net,219.100.37.59,342.68,443,false,73,219.100.37.236
-Japan,public-vpn-160.opengw.net,219.100.37.124,310.16,443,false,67,219.100.37.240
 Japan,public-vpn-43.opengw.net,219.100.37.7,350.21,443,false,52,219.100.37.233
-Japan,public-vpn-226.opengw.net,219.100.37.201,320.88,443,false,63,219.100.37.245
-Japan,public-vpn-234.opengw.net,219.100.37.172,298.37,443,false,67,219.100.37.243
 Japan,public-vpn-51.opengw.net,219.100.37.13,285.35,443,false,52,219.100.37.233
-Japan,vpn204635782.opengw.net,126.65.150.246,450.23,1441,true,8,126.65.150.246
-Japan,public-vpn-189.opengw.net,219.100.37.180,875.84,443,false,48,219.100.37.244
-Japan,vpn147580804.opengw.net,60.99.101.110,292.16,1234,,,
+Japan,public-vpn-160.opengw.net,219.100.37.124,310.16,443,false,66,219.100.37.240
+Japan,public-vpn-251.opengw.net,219.100.37.223,856.36,443,false,77,219.100.37.246
 Japan,vpn721529125.opengw.net,219.211.237.23,91.87,1896,,,
-United States,vpn501053947.opengw.net,24.91.193.118,114.79,1727,true,40,24.91.193.118
-Korea Republic of,vpn759929124.opengw.net,118.219.212.209,459.19,1398,true,2,118.219.212.209
-Korea Republic of,vpn317514449.opengw.net,221.141.92.179,276.42,995,,,
-United States,vpn810885209.opengw.net,24.160.32.129,360.30,1564,true,8,24.160.32.129
-Korea Republic of,vpn114841840.opengw.net,122.128.130.21,356.18,1585,true,0,122.128.130.21
-United States,vpn151297916.opengw.net,23.93.12.181,99.50,1782,true,8,23.93.12.181
-Japan,vpn449972528.opengw.net,60.71.44.227,63.79,1917,true,9,60.71.44.227
-Japan,vpn223114256.opengw.net,126.26.225.118,85.86,1210,true,5,126.26.225.118
-Korea Republic of,vpn316272186.opengw.net,175.208.245.143,65.38,1600,,,
-Japan,public-vpn-65.opengw.net,219.100.37.82,434.07,443,false,83,219.100.37.238
+Japan,public-vpn-189.opengw.net,219.100.37.180,875.84,443,false,48,219.100.37.244
+Japan,public-vpn-226.opengw.net,219.100.37.201,320.88,443,false,62,219.100.37.245
+Japan,public-vpn-240.opengw.net,219.100.37.216,504.16,443,false,77,219.100.37.246
 Japan,vpn514413293.opengw.net,110.67.129.31,962.90,1412,true,0,110.67.129.31
+Japan,vpn449972528.opengw.net,60.71.44.227,63.79,1917,true,9,60.71.44.227
 Japan,vpn898436612.opengw.net,126.124.246.43,594.62,1507,true,4,126.124.246.43
-Japan,vpn221983504.opengw.net,125.29.103.65,47.51,1299,true,10,125.29.103.65
 Japan,vpn736504438.opengw.net,126.38.21.133,457.37,1834,true,6,126.121.255.27
+Korea Republic of,vpn114841840.opengw.net,122.128.130.21,356.18,1585,true,0,122.128.130.21
+Korea Republic of,vpn759929124.opengw.net,118.219.212.209,459.19,1398,true,2,118.219.212.209
+Japan,vpn221983504.opengw.net,125.29.103.65,47.51,1299,true,10,125.29.103.65
 Japan,vpn321779845.opengw.net,106.159.95.188,81.09,1947,true,7,106.159.95.188
-Korea Republic of,vpn109989237.opengw.net,218.152.70.236,350.17,995,,,
-Korea Republic of,vpn384923948.opengw.net,14.63.56.28,360.33,1203,true,0,183.98.52.133
-Korea Republic of,vpn899757190.opengw.net,183.104.110.127,220.27,1935,true,4,183.104.110.127
 Korea Republic of,vpn895630926.opengw.net,61.96.70.113,85.41,1904,,,
-Korea Republic of,vpn373947110.opengw.net,121.50.237.93,87.11,995,true,8,123.99.69.71
-Japan,public-vpn-45.opengw.net,219.100.37.9,154.49,443,,,
-Russian Federation,vpn323345378.opengw.net,77.82.34.72,133.64,1540,true,0,77.82.34.72
+Korea Republic of,vpn316272186.opengw.net,175.208.245.143,65.38,1600,true,3,175.208.245.143
+Korea Republic of,vpn384923948.opengw.net,14.63.56.28,360.33,1203,true,0,183.98.52.133
+Japan,public-vpn-65.opengw.net,219.100.37.82,434.07,443,false,82,219.100.37.238
 Japan,vpn384166385.opengw.net,39.110.20.185,564.40,1544,true,3,39.110.20.185
-Japan,vpn694032449.opengw.net,59.129.182.187,485.37,1830,true,10,59.129.182.187
-Japan,vpn673622597.opengw.net,60.121.223.189,488.22,1592,true,2,60.121.223.189
-Japan,public-vpn-72.opengw.net,219.100.37.22,239.51,443,false,64,219.100.37.234
+Japan,public-vpn-45.opengw.net,219.100.37.9,154.49,443,false,52,219.100.37.233
+Korea Republic of,vpn109989237.opengw.net,218.152.70.236,350.17,995,true,7,59.5.131.26
 Japan,vpn622613092.opengw.net,221.188.59.229,259.01,1496,true,1,221.188.59.229
-Japan,vpn563806986.opengw.net,60.61.128.104,196.99,1757,true,2,60.61.128.104
-Japan,vpn818624077.opengw.net,61.27.42.185,232.86,1201,true,4,61.27.42.185
-Korea Republic of,vpn518772026.opengw.net,61.72.94.214,706.88,995,,,
+Japan,vpn673622597.opengw.net,60.121.223.189,488.22,1592,,,
+Japan,public-vpn-72.opengw.net,219.100.37.22,239.51,443,false,64,219.100.37.234
+Japan,vpn694032449.opengw.net,59.129.182.187,485.37,1830,true,10,59.129.182.187
+Korea Republic of,vpn518772026.opengw.net,61.72.94.214,706.88,995,true,98,211.192.54.219
 Korea Republic of,vpn660300968.opengw.net,1.230.134.224,484.03,995,true,5,211.109.119.190
-Japan,vpn736529887.opengw.net,125.2.252.52,88.11,1958,true,8,125.2.252.52
+Korea Republic of,vpn373947110.opengw.net,121.50.237.93,87.11,995,true,8,123.99.69.71
+Japan,vpn563806986.opengw.net,60.61.128.104,196.99,1757,true,2,60.61.128.104
 Korea Republic of,vpn204414021.opengw.net,121.138.132.127,424.28,1698,true,7,121.138.132.127
-Korea Republic of,vpn284003592.opengw.net,14.48.19.5,328.55,995,true,7,14.48.19.129
-Korea Republic of,vpn480183088.opengw.net,211.217.217.125,304.44,995,true,2,61.73.140.253
-Korea Republic of,vpn237445464.opengw.net,121.175.208.193,91.29,1324,true,7,121.175.208.193
 Korea Republic of,vpn893273760.opengw.net,14.47.236.43,86.28,1572,true,7,14.47.236.43
-Korea Republic of,vpn145379527.opengw.net,121.186.103.40,94.30,995,,,
-Korea Republic of,vpn892429087.opengw.net,211.47.106.181,69.98,1336,false,7,211.47.106.181
-Korea Republic of,vpn579502788.opengw.net,211.216.167.19,76.66,1954,true,42,211.216.167.19
-Korea Republic of,vpn631682929.opengw.net,175.199.129.108,79.00,1985,true,4,175.199.129.108
+Korea Republic of,vpn237445464.opengw.net,121.175.208.193,91.29,1324,true,7,121.175.208.193
+Korea Republic of,vpn892429087.opengw.net,211.47.106.181,69.98,1336,,,
 Korea Republic of,vpn432761464.opengw.net,110.35.175.200,42.71,1355,false,23,110.35.175.200
 Korea Republic of,vpn993732166.opengw.net,118.45.24.210,30.37,1780,true,3,118.45.24.210
-Croatia (LOCAL Name: Hrvatska),vpn429922709.opengw.net,150.40.105.7,165.16,443,false,64,150.40.105.7
+Japan,vpn983157569.opengw.net,126.1.52.210,873.65,1590,true,4,126.1.52.210
+Korea Republic of,vpn459629870.opengw.net,175.202.9.253,24.98,1289,true,1,175.202.9.253
 Korea Republic of,vpn403790020.opengw.net,221.158.213.241,18.50,1833,true,9,221.158.213.241
-Russian Federation,vpn250728690.opengw.net,79.105.129.17,345.41,1417,true,2,79.105.129.17
-Korea Republic of,vpn459629870.opengw.net,175.202.9.253,24.98,1289,,,
-Viet Nam,vpn949158831.opengw.net,42.118.231.23,120.89,1660,true,3,42.118.231.23
-Japan,vpn500578298.opengw.net,118.156.130.103,430.70,1538,true,6,118.156.130.103
-Japan,public-vpn-163.opengw.net,219.100.37.126,249.75,443,false,67,219.100.37.240
 Japan,public-vpn-76.opengw.net,219.100.37.50,521.28,443,false,73,219.100.37.236
-Japan,public-vpn-124.opengw.net,219.100.37.102,349.05,443,false,86,219.100.37.239
-Russian Federation,vpn638396087.opengw.net,45.146.152.74,62.23,1583,,,
-Japan,vpn397963893.opengw.net,121.87.191.88,359.28,1220,true,8,121.87.191.88
-Japan,vpn983157569.opengw.net,126.1.52.210,873.65,1590,,,
-Japan,vpn897910605.opengw.net,118.82.55.107,160.99,1290,,,
-Japan,vpn475680815.opengw.net,126.34.160.86,195.91,1376,,,
+Japan,vpn475680815.opengw.net,126.34.160.86,195.91,1376,true,3,126.34.160.86
+Croatia (LOCAL Name: Hrvatska),vpn429922709.opengw.net,150.40.105.7,165.16,443,false,64,150.40.105.7
 Japan,vpn339081424.opengw.net,61.197.32.21,126.47,1774,,,
-Japan,vpn685582217.opengw.net,119.47.102.55,99.23,995,true,9,218.231.175.207
 Japan,vpn367701259.opengw.net,114.19.192.131,42.60,1818,,,
-Japan,vpn167227310.opengw.net,61.7.69.137,23.30,1925,true,9,61.7.69.137
-Korea Republic of,vpn511677722.opengw.net,220.127.136.187,432.89,1985,true,9,220.127.136.187
-Korea Republic of,vpn754234555.opengw.net,58.120.113.186,282.76,1288,true,1,58.120.113.186
-Korea Republic of,vpn824185996.opengw.net,118.34.210.174,260.27,1819,true,6,118.34.210.174
-Korea Republic of,vpn189305209.opengw.net,221.154.167.228,69.84,1550,,,
-Korea Republic of,vpn210064848.opengw.net,61.76.11.83,47.42,1784,,,
 United States,vpn591337875.opengw.net,66.8.236.243,262.97,1556,true,6,66.8.236.243
+Japan,vpn685582217.opengw.net,119.47.102.55,99.23,995,true,9,218.231.175.207
+Japan,vpn897910605.opengw.net,118.82.55.107,160.99,1290,true,0,118.82.55.107
+Korea Republic of,vpn511677722.opengw.net,220.127.136.187,432.89,1985,true,9,220.127.136.187
+Korea Republic of,vpn210064848.opengw.net,61.76.11.83,47.42,1784,true,10,61.76.11.83
+Japan,public-vpn-124.opengw.net,219.100.37.102,349.05,443,false,86,219.100.37.239
 Korea Republic of,vpn560113193.opengw.net,183.109.110.174,200.09,1742,true,3,183.109.105.63
-Korea Republic of,vpn493420130.opengw.net,182.213.165.128,100.96,1294,true,6,182.213.165.128
-Korea Republic of,vpn108955624.opengw.net,183.108.165.50,126.47,995,true,8,14.54.48.151
-Korea Republic of,vpn215791012.opengw.net,118.33.153.180,55.20,1274,,,
-Japan,vpn943454944.opengw.net,202.143.210.27,903.13,1971,true,7,202.143.210.27
-Japan,public-vpn-75.opengw.net,219.100.37.24,262.51,443,false,64,219.100.37.234
-Japan,public-vpn-139.opengw.net,219.100.37.105,185.68,443,false,86,219.100.37.239
 Japan,vpn528768743.opengw.net,112.68.252.129,68.52,1205,true,5,112.68.252.129
+Japan,public-vpn-75.opengw.net,219.100.37.24,262.51,443,false,64,219.100.37.234
+Japan,vpn943454944.opengw.net,202.143.210.27,903.13,1971,true,7,202.143.210.27
+Korea Republic of,vpn215791012.opengw.net,118.33.153.180,55.20,1274,true,7,118.33.153.180
+Korea Republic of,vpn493420130.opengw.net,182.213.165.128,100.96,1294,true,6,182.213.165.128
 Japan,vpn400336698.opengw.net,153.211.4.150,90.59,1524,true,6,153.211.4.150
-Japan,public-vpn-222.opengw.net,219.100.37.183,459.41,443,false,48,219.100.37.244
-Japan,vpn579014654.opengw.net,114.183.19.32,87.94,1411,true,0,121.113.49.35
-Korea Republic of,vpn933621875.opengw.net,221.146.50.212,468.94,1317,true,1,221.146.50.212
+Japan,public-vpn-42.opengw.net,219.100.37.6,334.30,443,false,52,219.100.37.233
 Korea Republic of,vpn778629300.opengw.net,14.50.44.5,89.60,1500,true,12,14.50.44.5
 Korea Republic of,vpn941226390.opengw.net,121.160.77.177,45.17,1872,true,6,121.160.77.177
-Korea Republic of,vpn947999180.opengw.net,121.139.243.208,61.25,995,true,3,112.170.208.75
-Japan,public-vpn-42.opengw.net,219.100.37.6,334.30,443,false,52,219.100.37.233
-Japan,vpn279369077.opengw.net,131.147.196.35,101.22,1716,true,3,131.147.196.35
-Russian Federation,vpn964365012.opengw.net,37.200.77.6,78.54,1758,true,8,37.200.77.6
-Korea Republic of,vpn676945411.opengw.net,182.226.193.209,834.41,1236,true,2,182.226.193.209
-Thailand,vpn824324170.opengw.net,223.204.13.45,464.68,1447,true,2,49.48.109.177
 Korea Republic of,vpn702320781.opengw.net,210.204.168.73,272.30,995,true,6,59.13.148.167
-Korea Republic of,vpn855340230.opengw.net,210.178.97.55,82.03,1295,true,3,210.178.97.55
-Korea Republic of,vpn716995869.opengw.net,118.58.58.238,266.13,1851,true,5,118.58.58.238
-Russian Federation,vpn728522540.opengw.net,78.29.54.56,309.47,1227,true,2,78.29.54.56
-Korea Republic of,vpn472930231.opengw.net,147.47.24.12,178.38,995,false,73,147.47.24.28
-Russian Federation,vpn553370289.opengw.net,5.166.62.186,38.22,1588,true,9,5.166.62.186
-Russian Federation,vpn420948767.opengw.net,94.190.50.143,73.91,1470,true,1,94.190.50.143
-Korea Republic of,vpn603192043.opengw.net,49.166.176.121,7.93,1410,true,2,49.166.176.121
-Korea Republic of,vpn537213471.opengw.net,203.228.110.251,8.70,1346,true,9,203.228.110.251
-Korea Republic of,vpn468873543.opengw.net,175.193.123.121,67.53,1491,true,4,175.193.123.121
-Russian Federation,vpn180835692.opengw.net,46.48.226.108,52.18,1465,true,2,46.48.226.108
 Japan,vpn246132207.opengw.net,221.118.36.76,875.47,1620,true,7,221.118.36.76
+Korea Republic of,vpn947999180.opengw.net,121.139.243.208,61.25,995,true,3,112.170.208.75
+Korea Republic of,vpn716995869.opengw.net,118.58.58.238,266.13,1851,true,5,118.58.58.238
+Russian Federation,vpn638396087.opengw.net,45.146.152.74,62.23,1583,true,4,45.146.152.74
+Korea Republic of,vpn472930231.opengw.net,147.47.24.12,178.38,995,false,59,147.47.24.28
+Korea Republic of,vpn108955624.opengw.net,183.108.165.50,126.47,995,,,
+Korea Republic of,vpn855340230.opengw.net,210.178.97.55,82.03,1295,true,3,210.178.97.55
+Korea Republic of,vpn537213471.opengw.net,203.228.110.251,8.70,1346,true,9,203.228.110.251
+Thailand,vpn824324170.opengw.net,223.204.13.45,464.68,1447,,,
+Japan,vpn279369077.opengw.net,131.147.196.35,101.22,1716,true,3,131.147.196.35
+Japan,vpn281431237.opengw.net,221.132.110.237,94.14,1913,true,2,221.132.110.237
 Japan,vpn398717146.opengw.net,118.104.79.222,270.10,1289,true,8,118.104.79.222
-Japan,vpn281431237.opengw.net,221.132.110.237,94.14,1913,,,
-Singapore,vpn264137525.opengw.net,64.120.92.153,369.73,995,false,47,64.120.92.153
-Japan,vpn843795415.opengw.net,60.103.252.159,324.08,1991,true,6,60.103.252.159
-Korea Republic of,vpn866140670.opengw.net,121.172.119.137,408.24,443,true,7,125.133.160.49
-Russian Federation,vpn807043574.opengw.net,77.35.136.124,63.23,1280,,,
-Korea Republic of,vpn373784717.opengw.net,121.153.61.25,590.07,995,true,5,211.55.218.73
-Japan,vpn473388778.opengw.net,60.96.219.14,72.67,1889,true,5,60.96.219.14
+Korea Republic of,vpn468873543.opengw.net,175.193.123.121,67.53,1491,true,4,175.193.123.121
+Korea Republic of,vpn603192043.opengw.net,49.166.176.121,7.93,1410,true,2,49.166.176.121
 Korea Republic of,vpn391534301.opengw.net,59.6.127.18,339.06,1872,true,5,59.6.127.18
+Korea Republic of,vpn866140670.opengw.net,121.172.119.137,408.24,443,true,7,125.133.160.49
+Korea Republic of,vpn373784717.opengw.net,121.153.61.25,590.07,995,true,5,211.55.218.73
+Russian Federation,vpn964365012.opengw.net,37.200.77.6,78.54,1758,true,8,37.200.77.6
+Japan,public-vpn-139.opengw.net,219.100.37.105,185.68,443,,,
+Japan,public-vpn-222.opengw.net,219.100.37.183,459.41,443,,,
+Japan,public-vpn-219.opengw.net,219.100.37.206,275.27,443,false,62,219.100.37.245
 Korea Republic of,vpn363831111.opengw.net,183.96.48.119,314.02,995,true,3,183.96.48.144
-Japan,public-vpn-219.opengw.net,219.100.37.206,275.27,443,false,63,219.100.37.245
-Japan,public-vpn-201.opengw.net,219.100.37.212,269.31,443,false,77,219.100.37.246
+Japan,public-vpn-137.opengw.net,219.100.37.116,270.51,443,false,66,219.100.37.240
 Korea Republic of,vpn767995227.opengw.net,61.75.15.61,298.56,995,true,84,61.75.15.61
-Russian Federation,vpn151201173.opengw.net,178.163.116.157,135.73,1822,true,7,178.163.116.157
-Japan,public-vpn-137.opengw.net,219.100.37.116,270.51,443,false,67,219.100.37.240
-Japan,vpn143703231.opengw.net,118.237.36.183,296.65,1372,true,72,118.237.36.183
-Korea Republic of,vpn112085302.opengw.net,58.120.95.249,820.91,995,,,
-Korea Republic of,vpn917723222.opengw.net,218.153.159.13,640.93,995,,,
-Korea Republic of,vpn163558450.opengw.net,1.240.231.217,424.00,1815,,,
-Korea Republic of,vpn458234029.opengw.net,210.123.205.207,433.70,1377,true,0,210.123.205.207
-Japan,public-vpn-195.opengw.net,219.100.37.195,256.22,443,false,63,219.100.37.245
+Singapore,vpn264137525.opengw.net,64.120.92.153,369.73,995,false,41,64.120.92.153
+Japan,public-vpn-201.opengw.net,219.100.37.212,269.31,443,false,77,219.100.37.246
 Korea Republic of,vpn372901574.opengw.net,121.144.61.22,280.73,995,true,5,61.76.157.218
 Korea Republic of,vpn504195780.opengw.net,118.34.162.121,125.41,995,true,10,14.33.104.126
-Korea Republic of,vpn231490477.opengw.net,119.202.83.192,182.51,995,true,1,119.202.83.189
+Korea Republic of,vpn917723222.opengw.net,218.153.159.13,640.93,995,true,6,121.138.92.212
+Korea Republic of,vpn163558450.opengw.net,1.240.231.217,424.00,1815,true,7,1.240.231.217
+Japan,public-vpn-195.opengw.net,219.100.37.195,256.22,443,false,62,219.100.37.245
+Korea Republic of,vpn458234029.opengw.net,210.123.205.207,433.70,1377,true,0,210.123.205.207
+Japan,vpn678504843.opengw.net,219.104.84.18,327.95,1926,true,2,219.104.84.18
 Korea Republic of,vpn897795796.opengw.net,121.185.133.117,90.30,1664,true,4,121.185.133.117
+Japan,vpn579014654.opengw.net,114.183.19.32,87.94,1411,true,0,121.113.49.35
 Korea Republic of,vpn583967753.opengw.net,59.24.182.137,178.97,1950,true,1,59.24.182.137
+Korea Republic of,vpn231490477.opengw.net,119.202.83.192,182.51,995,true,1,119.202.83.189
 Korea Republic of,vpn658559967.opengw.net,222.118.238.58,62.82,995,true,4,222.118.238.58
 Korea Republic of,vpn990249039.opengw.net,118.42.152.221,28.09,1374,true,2,118.42.152.221
-Japan,vpn226881679.opengw.net,59.138.42.158,941.06,1246,true,0,59.138.42.158
-Japan,public-vpn-84.opengw.net,219.100.37.29,435.44,443,false,64,219.100.37.234
-Japan,vpn678504843.opengw.net,219.104.84.18,327.95,1926,true,2,219.104.84.18
-Japan,vpn603234016.opengw.net,220.109.55.183,194.65,1768,,,
-Japan,vpn711677985.opengw.net,60.126.0.2,422.75,1730,,,
-Japan,vpn724602368.opengw.net,133.123.84.232,7.97,1347,true,5,133.123.84.232
+Japan,vpn711677985.opengw.net,60.126.0.2,422.75,1730,true,63,60.126.0.2
 Japan,vpn738369133.opengw.net,126.129.163.110,65.01,1960,true,7,126.129.163.110
-Korea Republic of,vpn347415860.opengw.net,222.107.120.211,671.20,1336,true,1,222.107.120.211
-Korea Republic of,vpn889992156.opengw.net,121.168.155.10,342.30,1376,true,6,121.168.155.10
-Korea Republic of,vpn888920959.opengw.net,222.109.75.138,437.68,995,true,7,121.161.245.51
-Japan,public-vpn-134.opengw.net,219.100.37.104,592.34,443,,,
+Russian Federation,vpn420948767.opengw.net,94.190.50.143,73.91,1470,,,
+Japan,public-vpn-84.opengw.net,219.100.37.29,435.44,443,false,64,219.100.37.234
+Japan,vpn724602368.opengw.net,133.123.84.232,7.97,1347,true,5,133.123.84.232
 Korea Republic of,vpn107250198.opengw.net,218.234.12.77,96.33,1824,true,4,218.234.12.77
-Finland,vpn544850857.opengw.net,91.156.122.79,127.65,1305,true,4,91.156.122.79
+Korea Republic of,vpn347415860.opengw.net,222.107.120.211,671.20,1336,true,1,222.107.120.211
 Korea Republic of,vpn903373680.opengw.net,221.163.106.106,78.05,1865,true,6,221.163.106.106
-Korea Republic of,vpn305114740.opengw.net,121.187.145.64,89.94,995,true,8,121.187.145.165
-Korea Republic of,vpn885473720.opengw.net,117.123.68.21,88.17,995,true,6,117.123.68.21
-Korea Republic of,vpn647196401.opengw.net,118.46.72.72,66.34,1305,true,2,118.46.72.72
-Korea Republic of,vpn679853140.opengw.net,112.186.140.145,24.44,995,true,3,112.186.140.145
 Japan,vpn393913001.opengw.net,114.187.215.46,374.12,1288,true,4,114.187.215.46
-Japan,public-vpn-121.opengw.net,219.100.37.88,279.36,443,false,83,219.100.37.238
-Japan,vpn746263729.opengw.net,222.150.22.182,301.55,1778,true,6,222.150.22.182
-Viet Nam,vpn178239969.opengw.net,183.80.218.11,79.85,1634,true,34,183.80.218.11
-Japan,public-vpn-230.opengw.net,219.100.37.202,230.10,443,false,63,219.100.37.245
-Japan,vpn815142268.opengw.net,115.162.68.204,88.00,1599,,,
-Japan,vpn104312461.opengw.net,133.123.105.224,92.20,1947,true,2,133.123.105.224
-Japan,vpn532189985.opengw.net,175.177.114.100,80.41,1281,true,8,175.177.114.100
-Korea Republic of,vpn792304730.opengw.net,221.158.76.75,427.85,1775,true,7,221.158.76.75
-Korea Republic of,vpn333824249.opengw.net,106.250.211.122,491.60,995,,,
-Korea Republic of,vpn730239535.opengw.net,222.120.102.40,94.54,995,,,
-Japan,public-vpn-241.opengw.net,219.100.37.182,533.74,443,,,
-Korea Republic of,vpn427063416.opengw.net,222.232.103.200,86.88,1453,true,5,222.232.103.200
+Japan,public-vpn-121.opengw.net,219.100.37.88,279.36,443,false,82,219.100.37.238
+Japan,vpn815142268.opengw.net,115.162.68.204,88.00,1599,true,0,115.162.68.204
+Korea Republic of,vpn305114740.opengw.net,121.187.145.64,89.94,995,true,8,121.187.145.165
+Japan,public-vpn-134.opengw.net,219.100.37.104,592.34,443,false,86,219.100.37.239
+Korea Republic of,vpn888920959.opengw.net,222.109.75.138,437.68,995,true,7,121.161.245.51
+Korea Republic of,vpn679853140.opengw.net,112.186.140.145,24.44,995,true,3,112.186.140.145
+Korea Republic of,vpn889992156.opengw.net,121.168.155.10,342.30,1376,true,6,121.168.155.10
 United States,vpn793900501.opengw.net,46.110.67.14,68.28,1387,true,3,46.110.67.14
+Japan,vpn532189985.opengw.net,175.177.114.100,80.41,1281,true,8,175.177.114.100
+Korea Republic of,vpn647196401.opengw.net,118.46.72.72,66.34,1305,true,2,118.46.72.72
+Korea Republic of,vpn792304730.opengw.net,221.158.76.75,427.85,1775,true,9,112.166.136.204
+Finland,vpn544850857.opengw.net,91.156.122.79,127.65,1305,true,4,91.156.122.79
+Korea Republic of,vpn730239535.opengw.net,222.120.102.40,94.54,995,true,30,211.104.43.78
+Korea Republic of,vpn333824249.opengw.net,106.250.211.122,491.60,995,true,8,106.250.211.112
+Korea Republic of,vpn427063416.opengw.net,222.232.103.200,86.88,1453,true,5,222.232.103.200
+Russian Federation,vpn151201173.opengw.net,178.163.116.157,135.73,1822,,,
+Japan,vpn122623644.opengw.net,101.1.153.226,350.99,1842,true,4,101.1.153.226
+Korea Republic of,vpn885473720.opengw.net,117.123.68.21,88.17,995,,,
+Japan,public-vpn-241.opengw.net,219.100.37.182,533.74,443,false,48,219.100.37.244
 Korea Republic of,vpn984383833.opengw.net,211.213.98.231,85.24,1764,true,10,211.213.98.231
-United States,vpn810828445.opengw.net,47.158.154.33,149.88,1841,true,10,47.158.154.33
-Russian Federation,vpn940687113.opengw.net,109.63.149.150,40.17,1771,true,3,109.63.149.150
-Korea Republic of,vpn738072531.opengw.net,112.72.196.6,46.40,1528,,,
-Russian Federation,vpn828037959.opengw.net,5.143.73.238,95.24,1904,true,13,5.143.73.238
-Japan,vpn251445827.opengw.net,118.105.84.229,962.59,1744,true,2,118.105.84.229
-Japan,vpn122623644.opengw.net,101.1.153.226,350.99,1842,,,
-Japan,vpn564748125.opengw.net,119.150.1.93,692.35,1491,true,3,115.30.232.59
 Japan,vpn484185679.opengw.net,60.47.231.244,340.87,1917,true,3,60.47.231.244
-Japan,vpn468416634.opengw.net,119.240.1.149,43.52,1667,true,9,119.240.1.149
-Japan,vpn142379586.opengw.net,60.68.16.226,534.34,1228,,,
-Korea Republic of,vpn299774538.opengw.net,182.218.59.91,824.84,995,true,0,182.218.59.62
 Japan,vpn418926862.opengw.net,133.247.9.214,247.77,1507,true,0,133.247.9.214
 Korea Republic of,vpn212527836.opengw.net,220.120.133.103,266.56,1760,true,3,220.120.133.103
 Korea Republic of,vpn421534166.opengw.net,222.99.239.176,464.12,995,true,5,125.130.45.151
-Korea Republic of,vpn283902592.opengw.net,121.174.249.103,96.57,995,,,
+Korea Republic of,vpn738072531.opengw.net,112.72.196.6,46.40,1528,true,1,112.72.196.6
+Korea Republic of,vpn283902592.opengw.net,121.174.249.103,96.57,995,true,2,121.174.249.103
 Korea Republic of,vpn216637893.opengw.net,211.197.155.239,193.87,1803,true,3,211.197.155.239
-Korea Republic of,vpn917941269.opengw.net,211.248.198.222,128.46,1578,true,8,211.248.198.222
-Korea Republic of,vpn549089690.opengw.net,110.11.8.13,83.55,1880,true,10,110.11.8.13
-Korea Republic of,vpn995161886.opengw.net,121.184.221.76,84.89,995,true,9,125.138.253.118
-Korea Republic of,vpn723985611.opengw.net,210.99.145.142,77.98,1287,true,7,210.99.145.142
-Korea Republic of,vpn862775665.opengw.net,211.61.241.2,91.01,1612,false,21,211.61.241.2
-Korea Republic of,vpn152067795.opengw.net,180.231.86.46,53.30,1631,true,41,180.231.86.46
-Korea Republic of,vpn911199571.opengw.net,175.200.253.213,76.22,995,true,7,59.20.232.27
 Korea Republic of,vpn699620341.opengw.net,61.254.51.18,30.58,995,true,5,61.98.1.121
-Korea Republic of,vpn324746693.opengw.net,211.47.102.55,39.10,1700,false,19,211.47.102.55
 Korea Republic of,vpn559361417.opengw.net,221.154.140.201,26.47,995,true,3,121.143.201.53
-Russian Federation,vpn355512812.opengw.net,95.190.171.118,100.11,1381,true,1,95.190.171.118
+Korea Republic of,vpn911199571.opengw.net,175.200.253.213,76.22,995,true,7,59.20.232.27
+Japan,vpn564748125.opengw.net,119.150.1.93,692.35,1491,,,
+Korea Republic of,vpn723985611.opengw.net,210.99.145.142,77.98,1287,true,7,210.99.145.142
+Korea Republic of,vpn152067795.opengw.net,180.231.86.46,53.30,1631,true,41,180.231.86.46
 Korea Republic of,vpn127223436.opengw.net,114.199.51.176,9.87,995,true,12,114.199.51.206
-Russian Federation,vpn983088498.opengw.net,46.50.208.3,4.01,1400,true,8,46.50.208.3
-Russian Federation,vpn684766837.opengw.net,45.140.95.8,50.57,1857,true,2,45.140.95.8
-Japan,vpn905524612.opengw.net,180.200.18.11,372.59,1717,false,15,180.200.18.11
+Japan,public-vpn-162.opengw.net,219.100.37.125,215.00,443,false,66,219.100.37.240
+Korea Republic of,vpn862775665.opengw.net,211.61.241.2,91.01,1612,false,21,211.61.241.2
 Japan,public-vpn-78.opengw.net,219.100.37.53,369.58,443,false,73,219.100.37.236
 Japan,vpn104993915.opengw.net,104.251.157.4,828.93,1728,true,1,104.251.157.4
-Japan,public-vpn-162.opengw.net,219.100.37.125,215.00,443,false,67,219.100.37.240
-Japan,vpn711674780.opengw.net,124.32.30.64,93.64,1603,,,
-Japan,public-vpn-252.opengw.net,219.100.37.175,237.85,443,false,67,219.100.37.243
+Japan,vpn711674780.opengw.net,124.32.30.64,93.64,1603,true,4,124.32.30.64
 Japan,vpn379858910.opengw.net,126.115.253.212,438.93,1224,true,9,126.115.253.212
-Japan,vpn954697126.opengw.net,58.98.206.102,71.90,1546,true,2,58.98.206.102
 Korea Republic of,vpn598624048.opengw.net,112.186.126.166,361.43,995,true,5,222.98.140.169
-Korea Republic of,vpn679032476.opengw.net,14.42.181.37,419.06,995,true,5,222.96.158.229
+Japan,vpn954697126.opengw.net,58.98.206.102,71.90,1546,true,2,58.98.206.102
 Korea Republic of,vpn988447200.opengw.net,183.98.1.155,120.17,995,true,2,121.133.77.237
-Russian Federation,vpn876898383.opengw.net,77.35.31.106,54.27,1847,,,
+Korea Republic of,vpn679032476.opengw.net,14.42.181.37,419.06,995,true,5,222.96.158.229
 Japan,vpn500557821.opengw.net,60.153.248.204,212.99,1400,true,2,60.153.248.204
-United States,vpn852173626.opengw.net,47.160.97.223,319.44,1299,true,8,47.160.97.223
-Korea Republic of,vpn332026518.opengw.net,221.163.54.203,111.41,995,true,12,112.168.175.230
-Korea Republic of,vpn121045718.opengw.net,125.243.248.19,187.37,995,true,5,124.57.193.31
-Korea Republic of,vpn545221371.opengw.net,220.83.244.91,72.41,995,true,1,211.230.87.109
+Russian Federation,vpn983088498.opengw.net,46.50.208.3,4.01,1400,true,8,46.50.208.3
+Japan,public-vpn-252.opengw.net,219.100.37.175,237.85,443,,,
 Japan,vpn723194404.opengw.net,143.189.95.218,224.76,1971,true,62,143.189.95.218
-Korea Republic of,vpn877389800.opengw.net,182.224.219.195,59.75,1364,true,2,182.224.219.195
-Korea Republic of,vpn570676296.opengw.net,59.26.60.162,32.13,1783,true,9,59.26.60.162
+Russian Federation,vpn684766837.opengw.net,45.140.95.8,50.57,1857,true,2,45.140.95.8
+Japan,vpn670095336.opengw.net,39.111.204.72,875.61,1622,true,8,39.111.204.72
 Japan,public-vpn-54.opengw.net,219.100.37.19,775.11,443,false,64,219.100.37.234
 Japan,public-vpn-129.opengw.net,219.100.37.103,331.30,443,false,86,219.100.37.239
-Japan,vpn670095336.opengw.net,39.111.204.72,875.61,1622,true,8,39.111.204.72
-Thailand,vpn264766522.opengw.net,182.52.255.98,235.22,1954,true,9,182.52.255.98
-Japan,vpn329987705.opengw.net,120.74.54.109,731.39,1483,true,9,120.74.54.109
+Korea Republic of,vpn545221371.opengw.net,220.83.244.91,72.41,995,true,1,211.230.87.109
+Korea Republic of,vpn570676296.opengw.net,59.26.60.162,32.13,1783,true,9,59.26.60.162
+Korea Republic of,vpn121045718.opengw.net,125.243.248.19,187.37,995,true,5,124.57.193.31
 Japan,vpn492098027.opengw.net,203.145.125.82,278.04,1439,true,4,203.145.125.82
-Japan,vpn501671840.opengw.net,119.83.242.105,29.99,1285,true,4,119.83.242.105
-Korea Republic of,vpn859005905.opengw.net,210.97.103.109,390.84,1800,,,
+Korea Republic of,vpn859005905.opengw.net,210.97.103.109,390.84,1800,true,4,210.97.103.109
 Japan,vpn911251431.opengw.net,126.59.95.154,611.10,1661,true,7,126.59.95.154
-Korea Republic of,vpn433540982.opengw.net,203.241.208.136,478.09,1580,true,5,203.241.208.136
-Korea Republic of,vpn343930795.opengw.net,121.176.228.194,319.40,1454,true,7,121.176.228.194
-Korea Republic of,vpn531651322.opengw.net,210.99.247.91,339.38,995,true,7,211.221.135.49
-Korea Republic of,vpn251556737.opengw.net,1.212.119.205,292.52,995,true,0,115.93.143.230
-Japan,vpn169949742.opengw.net,180.18.88.204,215.74,1437,,,
-Korea Republic of,vpn157412522.opengw.net,58.77.30.52,90.33,1821,true,10,58.77.30.52
-Korea Republic of,vpn416596627.opengw.net,121.159.143.36,26.21,995,true,7,121.184.120.52
-Korea Republic of,vpn466281884.opengw.net,112.166.16.155,373.61,1900,true,4,112.166.16.155
-Japan,public-vpn-126.opengw.net,219.100.37.99,436.37,443,false,86,219.100.37.239
-Russian Federation,vpn622056153.opengw.net,178.187.151.21,186.03,1916,true,6,178.187.151.21
+Japan,vpn329987705.opengw.net,120.74.54.109,731.39,1483,true,9,120.74.54.109
 Japan,vpn105075797.opengw.net,112.69.10.38,354.83,1890,true,5,112.69.10.38
-Japan,vpn449898439.opengw.net,121.85.245.8,92.17,1208,true,1,121.85.245.8
-Viet Nam,vpn112014447.opengw.net,183.80.170.47,366.72,1720,true,5,42.115.118.226
-Japan,vpn962807581.opengw.net,180.63.127.109,201.98,1613,true,5,180.63.127.109
-Japan,vpn802766799.opengw.net,175.128.95.93,149.88,1648,true,7,175.128.95.93
+Korea Republic of,vpn251556737.opengw.net,1.212.119.205,292.52,995,true,0,115.93.143.230
+Korea Republic of,vpn343930795.opengw.net,121.176.228.194,319.40,1454,true,7,121.176.228.194
+Korea Republic of,vpn466281884.opengw.net,112.166.16.155,373.61,1900,true,4,112.166.16.155
 Japan,vpn689958394.opengw.net,112.69.175.137,73.40,1828,true,5,112.69.175.137
-Korea Republic of,vpn326613844.opengw.net,218.153.203.214,424.84,995,true,5,220.117.227.87
-Korea Republic of,vpn573011422.opengw.net,112.156.19.217,649.64,995,true,5,112.156.19.196
-Korea Republic of,vpn529648607.opengw.net,175.205.205.169,656.44,1811,true,5,175.205.205.169
-Korea Republic of,vpn694663858.opengw.net,1.239.107.78,488.70,1491,true,13,1.239.107.78
-Korea Republic of,vpn805501458.opengw.net,221.161.109.10,465.55,995,true,4,221.161.52.51
-Korea Republic of,vpn569396308.opengw.net,125.131.231.62,371.36,1632,true,2,125.131.231.62
+Korea Republic of,vpn416596627.opengw.net,121.159.143.36,26.21,995,true,7,121.184.120.52
 Korea Republic of,vpn810486248.opengw.net,220.73.105.160,238.91,995,true,5,220.73.105.200
+Korea Republic of,vpn805501458.opengw.net,221.161.109.10,465.55,995,true,4,221.161.52.51
+Korea Republic of,vpn529648607.opengw.net,175.205.205.169,656.44,1811,true,5,175.205.205.169
+Korea Republic of,vpn569396308.opengw.net,125.131.231.62,371.36,1632,true,2,125.131.231.62
+Japan,vpn802766799.opengw.net,175.128.95.93,149.88,1648,true,7,175.128.95.93
+Korea Republic of,vpn611041932.opengw.net,125.129.221.37,333.50,995,true,1,175.211.89.53
 Korea Republic of,vpn890396486.opengw.net,183.104.169.115,262.18,1588,true,4,183.104.169.115
-Korea Republic of,vpn611041932.opengw.net,125.129.221.37,333.50,995,true,6,222.110.61.44
-Korea Republic of,vpn840241703.opengw.net,121.164.184.188,105.96,1987,true,4,121.164.184.188
-United States,vpn780799251.opengw.net,97.113.93.216,13.08,1821,true,4,97.113.151.190
-Korea Republic of,vpn462059193.opengw.net,58.233.2.51,85.16,1868,true,3,58.233.2.51
 Korea Republic of,vpn283661088.opengw.net,210.178.90.4,88.77,995,true,1,211.48.118.147
-Korea Republic of,vpn893442734.opengw.net,112.166.252.229,137.20,1890,true,8,112.166.252.229
+Korea Republic of,vpn292059862.opengw.net,59.21.104.173,58.14,1401,true,2,59.21.104.173
 Korea Republic of,vpn959619715.opengw.net,211.185.182.197,85.42,1710,true,4,211.185.182.197
 Korea Republic of,vpn157021948.opengw.net,121.190.17.147,43.73,1355,true,6,121.190.17.147
-Korea Republic of,vpn292059862.opengw.net,59.21.104.173,58.14,1401,true,2,59.21.104.173
-Japan,vpn798662158.opengw.net,59.136.192.205,812.08,1893,true,2,59.136.192.205
+Japan,vpn306037816.opengw.net,59.142.40.235,316.78,1724,true,3,59.142.40.235
 Korea Republic of,vpn855203023.opengw.net,112.184.50.195,80.88,1267,true,4,112.184.50.195
-Japan,vpn306037816.opengw.net,59.142.40.235,316.78,1724,,,
-Japan,vpn986036793.opengw.net,60.95.2.247,518.58,1862,true,0,60.95.2.247
-Viet Nam,vpn717907557.opengw.net,113.190.254.210,30.82,1561,true,6,113.190.254.210
-Japan,vpn272666476.opengw.net,126.93.77.59,480.40,1659,true,3,126.93.77.59
-Japan,vpn952955676.opengw.net,42.146.26.62,264.07,1587,true,1,42.146.26.62
-Korea Republic of,vpn360713830.opengw.net,14.51.196.59,298.81,995,,,
-Japan,vpn213841296.opengw.net,126.100.197.178,55.38,1210,true,1,126.100.197.178
-Korea Republic of,vpn742294598.opengw.net,1.240.44.87,312.26,995,true,20,1.240.44.23
-Korea Republic of,vpn174820820.opengw.net,121.189.125.34,438.84,995,true,1,211.105.239.40
-Korea Republic of,vpn782202640.opengw.net,175.192.209.129,338.32,1456,true,5,175.192.209.129
+Japan,vpn798662158.opengw.net,59.136.192.205,812.08,1893,true,2,59.136.192.205
+Korea Republic of,vpn694663858.opengw.net,1.239.107.78,488.70,1491,true,13,1.239.107.78
+Korea Republic of,vpn782202640.opengw.net,175.192.209.129,338.32,1456,,,
+Korea Republic of,vpn360713830.opengw.net,14.51.196.59,298.81,995,true,6,14.51.197.42
 Korea Republic of,vpn333672062.opengw.net,121.153.140.159,244.99,1769,true,5,121.153.140.159
-Korea Republic of,vpn400016974.opengw.net,175.201.99.23,94.53,1761,true,2,175.201.99.23
-Korea Republic of,vpn190253849.opengw.net,58.126.16.227,92.96,1457,true,3,58.126.16.227
-Korea Republic of,vpn285066637.opengw.net,112.160.48.126,35.77,995,true,6,121.172.168.140
+Japan,vpn952955676.opengw.net,42.146.26.62,264.07,1587,true,1,42.146.26.62
+Japan,public-vpn-126.opengw.net,219.100.37.99,436.37,443,,,
+Korea Republic of,vpn174820820.opengw.net,121.189.125.34,438.84,995,true,1,211.105.239.40
+Russian Federation,vpn622056153.opengw.net,178.187.151.21,186.03,1916,true,6,178.187.151.21
+Thailand,vpn264766522.opengw.net,182.52.255.98,235.22,1954,true,9,182.52.255.98
 Japan,vpn144452604.opengw.net,160.86.204.44,851.94,1758,true,4,160.86.204.44
-Japan,public-vpn-199.opengw.net,219.100.37.196,664.41,443,,,
-Japan,vpn981697033.opengw.net,113.145.230.120,474.54,1254,true,1,113.145.230.120
+Korea Republic of,vpn400016974.opengw.net,175.201.99.23,94.53,1761,true,2,175.201.99.23
+Viet Nam,vpn717907557.opengw.net,113.190.254.210,30.82,1561,true,6,113.190.254.210
 Japan,vpn194891947.opengw.net,125.3.239.35,453.37,1301,true,4,125.3.239.35
-Japan,vpn417812100.opengw.net,60.61.234.94,243.07,1862,true,6,60.61.234.94
-Japan,vpn941456696.opengw.net,111.105.129.245,50.17,1876,true,6,111.105.129.245
-Japan,vpn109942316.opengw.net,221.71.179.28,437.87,1856,,,
-Mexico,vpn246230397.opengw.net,177.239.89.181,131.52,1412,true,5,177.239.89.181
+Japan,vpn266441259.opengw.net,60.114.233.246,425.61,1777,true,4,60.114.233.246
+Korea Republic of,vpn285066637.opengw.net,112.160.48.126,35.77,995,true,6,121.172.168.140
+Japan,vpn981697033.opengw.net,113.145.230.120,474.54,1254,true,1,113.145.230.120
 Korea Republic of,vpn768409895.opengw.net,221.160.156.9,357.69,995,true,1,125.140.161.2
-Korea Republic of,vpn689088618.opengw.net,14.39.164.134,83.11,995,true,7,220.72.228.196
-Korea Republic of,vpn365193418.opengw.net,14.41.102.240,214.38,995,true,7,14.41.101.235
-Japan,vpn266441259.opengw.net,60.114.233.246,425.61,1777,,,
-Viet Nam,vpn809278086.opengw.net,183.80.218.11,54.40,1356,true,34,183.80.218.11
-Japan,vpn323969792.opengw.net,110.129.129.185,73.08,1919,true,6,110.129.129.185
-Japan,vpn125877854.opengw.net,42.127.196.215,2.93,1926,true,7,42.127.196.215
+Japan,vpn417812100.opengw.net,60.61.234.94,243.07,1862,,,
 Japan,vpn831355177.opengw.net,126.107.121.209,296.99,1426,true,4,126.107.121.209
-Korea Republic of,vpn639356368.opengw.net,175.210.238.10,751.54,1600,true,4,175.210.238.10
+Korea Republic of,vpn689088618.opengw.net,14.39.164.134,83.11,995,true,7,220.72.228.196
+Korea Republic of,vpn190253849.opengw.net,58.126.16.227,92.96,1457,true,3,58.126.16.227
+Korea Republic of,vpn869853663.opengw.net,14.47.142.41,231.00,1296,true,30,14.47.142.41
+Japan,vpn323969792.opengw.net,110.129.129.185,73.08,1919,true,6,110.129.129.185
+Russian Federation,vpn876898383.opengw.net,77.35.31.106,54.27,1847,,,
 Korea Republic of,vpn362982314.opengw.net,211.253.105.5,913.49,995,true,4,14.57.177.180
 Korea Republic of,vpn960606703.opengw.net,220.85.144.80,731.76,995,true,1,59.9.228.30
-Korea Republic of,vpn869853663.opengw.net,14.47.142.41,231.00,1296,true,30,14.47.142.41
-Korea Republic of,vpn645712910.opengw.net,211.198.190.128,341.44,1599,true,4,211.198.190.128
 Korea Republic of,vpn767234801.opengw.net,203.254.127.203,415.01,1358,true,3,203.254.127.203
 Korea Republic of,vpn239222670.opengw.net,14.43.106.184,122.83,1303,true,25,14.43.106.184
-Korea Republic of,vpn756815640.opengw.net,112.212.255.167,93.45,1530,true,1,112.212.255.167
-Korea Republic of,vpn688587406.opengw.net,211.106.85.242,72.20,1574,,,
+Korea Republic of,vpn688587406.opengw.net,211.106.85.242,72.20,1574,true,7,211.106.85.242
 Korea Republic of,vpn934987136.opengw.net,119.192.210.134,90.31,1403,true,5,119.192.210.134
-Japan,vpn767048713.opengw.net,118.159.108.111,696.88,1281,,,
-Korea Republic of,vpn887062109.opengw.net,222.114.71.245,66.01,1805,true,7,222.114.71.245
-Japan,vpn862880736.opengw.net,147.192.109.104,895.21,1216,true,26,147.192.109.104
-Korea Republic of,vpn757870457.opengw.net,220.117.93.56,58.62,1947,true,7,220.117.93.56
-Korea Republic of,vpn679130016.opengw.net,121.157.121.121,50.80,995,,,
 Japan,vpn910622755.opengw.net,59.142.12.62,538.08,1568,true,7,59.142.12.62
-Japan,public-vpn-67.opengw.net,219.100.37.84,398.70,443,false,83,219.100.37.238
+Viet Nam,vpn809278086.opengw.net,183.80.218.11,54.40,1356,,,
 Japan,vpn162700683.opengw.net,124.214.70.151,654.15,1384,true,5,124.214.70.151
-Japan,public-vpn-227.opengw.net,219.100.37.185,270.74,443,false,48,219.100.37.244
+Korea Republic of,vpn679130016.opengw.net,121.157.121.121,50.80,995,true,4,218.155.48.148
 Japan,vpn181361369.opengw.net,210.250.96.123,309.15,1366,true,1,210.250.96.123
-Japan,vpn644161234.opengw.net,27.91.151.160,175.38,1807,,,
-Japan,vpn761093832.opengw.net,121.102.145.28,276.46,1958,true,2,121.102.145.28
-Viet Nam,vpn952129434.opengw.net,42.113.85.199,617.11,1878,true,4,42.116.245.4
+Japan,public-vpn-67.opengw.net,219.100.37.84,398.70,443,false,82,219.100.37.238
+Korea Republic of,vpn757870457.opengw.net,220.117.93.56,58.62,1947,true,7,220.117.93.56
 Korea Republic of,vpn106440386.opengw.net,220.127.205.136,724.42,1993,true,5,220.127.205.136
-Korea Republic of,vpn245217894.opengw.net,1.247.139.230,431.47,1599,true,5,1.247.139.230
-Japan,vpn767363608.opengw.net,126.130.159.35,228.01,1806,true,6,126.130.159.35
 Japan,vpn154774581.opengw.net,182.170.104.77,57.46,1968,true,5,182.170.104.77
+Japan,vpn644161234.opengw.net,27.91.151.160,175.38,1807,true,0,27.91.151.160
+Mexico,vpn246230397.opengw.net,177.239.89.181,131.52,1412,,,
+Japan,vpn347689862.opengw.net,219.121.130.73,894.70,1888,true,9,219.121.130.73
+Korea Republic of,vpn245217894.opengw.net,1.247.139.230,431.47,1599,true,5,1.247.139.230
 Korea Republic of,vpn881366099.opengw.net,121.134.123.107,605.77,995,true,4,14.52.127.47
-Korea Republic of,vpn462462944.opengw.net,119.196.57.192,431.35,1988,true,1,119.196.57.192
-Korea Republic of,vpn269638621.opengw.net,14.32.159.14,426.94,995,true,6,59.10.57.164
-Korea Republic of,vpn196131915.opengw.net,125.184.145.62,272.68,995,true,4,125.188.5.153
-Korea Republic of,vpn366178699.opengw.net,222.114.116.152,285.90,1335,true,5,222.114.116.152
-Korea Republic of,vpn974636512.opengw.net,112.214.106.76,75.97,1414,false,19,112.214.106.76
-Korea Republic of,vpn977196819.opengw.net,211.221.75.140,61.04,995,true,6,222.117.162.45
-Japan,vpn347689862.opengw.net,219.121.130.73,894.70,1888,,,
-Japan,vpn966880991.opengw.net,153.145.144.225,674.12,1870,,,
-Japan,public-vpn-151.opengw.net,219.100.37.120,406.98,443,false,67,219.100.37.240
-Japan,public-vpn-135.opengw.net,219.100.37.93,210.84,443,false,83,219.100.37.238
+Japan,vpn966880991.opengw.net,153.145.144.225,674.12,1870,true,6,153.145.144.225
 Japan,vpn667861253.opengw.net,59.136.199.164,236.01,1355,true,71,59.136.199.164
-Japan,vpn549204742.opengw.net,223.132.148.35,87.28,1538,true,7,223.132.148.35
+Japan,public-vpn-135.opengw.net,219.100.37.93,210.84,443,false,82,219.100.37.238
+Viet Nam,vpn952129434.opengw.net,42.113.85.199,617.11,1878,true,4,42.116.245.4
+Japan,public-vpn-151.opengw.net,219.100.37.120,406.98,443,false,66,219.100.37.240
+Korea Republic of,vpn269638621.opengw.net,14.32.159.14,426.94,995,true,6,59.10.57.164
+Korea Republic of,vpn366178699.opengw.net,222.114.116.152,285.90,1335,true,5,222.114.116.152
 Korea Republic of,vpn577919859.opengw.net,112.144.29.173,846.99,995,true,5,112.144.29.94
 Korea Republic of,vpn305783302.opengw.net,1.222.152.229,217.93,1676,,,
-Japan,vpn110639311.opengw.net,106.153.16.152,68.53,1764,true,2,106.153.16.152
-Spain,vpn458803622.opengw.net,79.112.171.238,351.07,1631,true,10,79.112.171.238
-Korea Republic of,vpn142898473.opengw.net,112.160.2.37,197.29,1570,true,10,112.160.2.37
-Korea Republic of,vpn974793023.opengw.net,112.163.55.122,125.57,995,true,6,112.163.55.122
-Korea Republic of,vpn571676717.opengw.net,222.111.32.166,67.73,1768,true,77,222.111.32.166
-Japan,vpn466639974.opengw.net,121.106.135.81,594.92,1659,,,
-Japan,public-vpn-55.opengw.net,219.100.37.20,314.97,443,false,64,219.100.37.234
+Japan,vpn466639974.opengw.net,121.106.135.81,594.92,1659,true,3,121.106.135.81
 Japan,public-vpn-144.opengw.net,219.100.37.106,308.38,443,false,86,219.100.37.239
-Korea Republic of,vpn801448249.opengw.net,125.130.73.14,91.57,1795,true,2,125.130.73.14
-Japan,vpn845193678.opengw.net,153.227.87.9,285.01,1626,,,
-Thailand,vpn924509283.opengw.net,27.130.71.221,253.43,1734,true,3,27.130.71.221
-Korea Republic of,vpn647079365.opengw.net,121.174.31.135,722.23,995,,,
+Korea Republic of,vpn142898473.opengw.net,112.160.2.37,197.29,1570,,,
+Japan,vpn110639311.opengw.net,106.153.16.152,68.53,1764,,,
+Korea Republic of,vpn571676717.opengw.net,222.111.32.166,67.73,1768,true,77,222.111.32.166
+Japan,public-vpn-55.opengw.net,219.100.37.20,314.97,443,false,64,219.100.37.234
+Japan,vpn841038279.opengw.net,126.214.203.87,659.00,1287,true,2,126.214.203.87
+Korea Republic of,vpn647079365.opengw.net,121.174.31.135,722.23,995,true,2,121.174.71.10
+Korea Republic of,vpn793886241.opengw.net,112.160.237.235,280.71,1645,true,40,112.160.237.235
+Japan,vpn791242999.opengw.net,133.123.1.153,641.82,1487,true,2,133.123.1.153
 Korea Republic of,vpn370930721.opengw.net,122.36.50.20,500.45,1238,true,13,122.36.50.20
-Korea Republic of,vpn793886241.opengw.net,112.160.237.235,280.71,1645,true,41,112.160.237.235
-Korea Republic of,vpn150040016.opengw.net,211.248.8.124,124.85,1680,true,2,211.248.8.124
-Korea Republic of,vpn342261759.opengw.net,220.119.109.118,95.34,1290,true,6,220.119.109.118
-Korea Republic of,vpn511477967.opengw.net,14.56.29.106,94.35,1502,true,2,14.56.29.106
-Korea Republic of,vpn429144366.opengw.net,218.237.44.234,91.27,1780,true,9,218.237.44.234
-Korea Republic of,vpn716362941.opengw.net,114.30.156.221,85.41,1854,true,9,114.30.156.221
-Korea Republic of,vpn484776697.opengw.net,59.26.60.221,87.10,995,true,6,59.26.60.246
-Korea Republic of,vpn476824279.opengw.net,183.101.131.89,40.24,995,true,1,222.112.81.151
+Japan,vpn892730167.opengw.net,125.52.245.75,670.49,1789,true,5,125.52.245.75
 Korea Republic of,vpn186778836.opengw.net,59.28.135.212,72.68,1702,true,0,59.28.135.212
+Korea Republic of,vpn511477967.opengw.net,14.56.29.106,94.35,1502,true,2,14.56.29.106
 Viet Nam,vpn706305964.opengw.net,1.54.163.40,629.70,1271,true,5,1.54.163.40
+Japan,public-vpn-182.opengw.net,219.100.37.177,1379.72,443,false,48,219.100.37.244
+Korea Republic of,vpn716362941.opengw.net,114.30.156.221,85.41,1854,true,9,114.30.156.221
+Japan,vpn544980346.opengw.net,111.234.171.25,418.08,1910,true,5,111.234.171.25
+Japan,vpn368196031.opengw.net,223.133.172.21,198.84,1735,true,2,223.133.172.21
+Japan,vpn385879754.opengw.net,126.54.6.143,95.27,1263,,,
+Japan,public-vpn-235.opengw.net,219.100.37.171,262.21,443,false,67,219.100.37.243
+Japan,vpn811338032.opengw.net,118.154.231.254,414.86,1893,true,0,118.154.231.254
+Japan,vpn919857584.opengw.net,202.213.179.104,62.15,1667,true,3,202.213.179.104
+Japan,vpn937243619.opengw.net,133.247.156.182,96.64,1396,false,27,133.247.156.182
+Japan,vpn755967672.opengw.net,203.133.220.104,128.94,1731,true,10,203.133.220.104
+Korea Republic of,vpn313325973.opengw.net,119.195.5.247,694.00,995,true,3,112.163.125.234
+Korea Republic of,vpn987062511.opengw.net,59.30.165.143,575.37,995,true,4,59.30.165.41
+Korea Republic of,vpn280502155.opengw.net,220.120.16.145,417.58,1219,true,9,220.120.16.145
+Japan,vpn421506563.opengw.net,114.19.144.13,57.75,1679,true,5,114.19.144.13
+Korea Republic of,vpn607845372.opengw.net,222.113.226.238,717.33,995,true,6,220.70.107.87
+Korea Republic of,vpn373566657.opengw.net,122.42.20.55,667.67,1899,true,3,122.42.20.55
+Korea Republic of,vpn763494850.opengw.net,114.200.185.104,556.05,995,true,3,39.113.55.132
+Korea Republic of,vpn273544973.opengw.net,121.169.18.206,456.28,995,true,10,121.137.254.48
+Korea Republic of,vpn526356001.opengw.net,121.167.47.64,357.81,995,true,6,222.107.28.81
+Korea Republic of,vpn149031553.opengw.net,14.45.26.238,238.08,1579,true,5,14.45.26.238
+Korea Republic of,vpn540395112.opengw.net,14.35.185.129,343.52,995,true,9,121.137.72.176
+Korea Republic of,vpn943851287.opengw.net,61.82.142.104,300.84,1764,true,5,61.82.142.104
+Korea Republic of,vpn848986098.opengw.net,182.216.94.150,458.80,995,,,
+Korea Republic of,vpn529583355.opengw.net,221.168.128.107,300.70,1231,true,10,221.168.128.107
+Korea Republic of,vpn900715832.opengw.net,125.141.69.206,96.42,1904,true,5,125.141.69.206
+Korea Republic of,vpn955700803.opengw.net,59.2.51.39,99.72,995,true,8,59.2.51.35
+Korea Republic of,vpn854946375.opengw.net,175.209.135.226,112.75,1456,true,2,175.209.135.226
+Korea Republic of,vpn971893538.opengw.net,59.20.128.226,86.04,1542,true,2,59.20.128.226
+Korea Republic of,vpn374662124.opengw.net,221.164.6.126,63.08,1598,true,2,221.164.6.126
+Korea Republic of,vpn351614236.opengw.net,112.146.217.193,281.10,995,true,3,112.146.217.201
+Korea Republic of,vpn287499843.opengw.net,222.99.47.201,72.13,995,true,6,59.13.133.51
+Korea Republic of,vpn326161661.opengw.net,61.76.87.157,57.12,995,true,87,128.134.220.216
+Korea Republic of,vpn471670078.opengw.net,222.111.230.9,41.37,995,true,10,211.196.44.169
+Korea Republic of,vpn214946447.opengw.net,211.49.151.5,89.89,1786,true,1,211.49.151.5
+Korea Republic of,vpn921806519.opengw.net,183.109.115.54,37.86,995,true,7,183.109.97.23
